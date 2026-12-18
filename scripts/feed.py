@@ -1,5 +1,5 @@
 import urllib.request, xml.etree.ElementTree as ET, json
-queries=["tecnologia","inteligência artificial","segurança da informação","meio ambiente","astronomia"]
+queries=["tecnologia","inteligência artificial","segurança da informação","telecomunicações","redes de computadores","meio ambiente","sustentabilidade","gestão ambiental","reciclagem","astronomia","ciência","filosofia","música","heavy metal","idade antiga","arqueologia","ufologia","ocultismo","literatura","poesia","astronautas antigos","música minimalista","cultura do café","Viamão"]
 out={}
 for q in queries:
     url=f"https://news.google.com/rss/search?q={urllib.parse.quote(q)}&hl=pt-BR&gl=BR&ceid=BR:pt-419"
