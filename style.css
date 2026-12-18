@@ -10,3 +10,6 @@ article p{font-size:18px}.hero{width:100%;max-height:420px;object-fit:cover;filt
 footer{border-top:4px solid #000;padding:24px;text-align:center;letter-spacing:3px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
 .ph{height:220px;border:3px dashed #000;display:flex;align-items:center;justify-content:center;letter-spacing:3px;background:repeating-linear-gradient(45deg,#fff 0 12px,#eee 12px 24px)}
 @media(max-width:760px){.layout{flex-direction:column;padding:14px}aside{flex:none}nav{position:static;flex-direction:row;flex-wrap:wrap}.cover{height:100px}}
+
+.foto-block{display:flex;align-items:center;justify-content:center;width:100%;aspect-ratio:1/1;margin-top:18px;background:#000 url("assets/4b1828_5d60d2588ecc49deba1bfcbc8043df0dmv2.jpg") center/cover;border:3px solid #000;filter:grayscale(100%) contrast(1.2)}
+.foto-block span{color:#fff;font-weight:900;letter-spacing:2px;text-transform:lowercase;text-shadow:2px 2px 0 #000;background:rgba(0,0,0,.45);padding:6px 10px}
