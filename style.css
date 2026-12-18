@@ -13,3 +13,4 @@ footer{border-top:4px solid #000;padding:24px;text-align:center;letter-spacing:3
 
 .foto-block{display:flex;align-items:center;justify-content:center;width:100%;aspect-ratio:1/1;margin-top:18px;background:#000 url("assets/4b1828_5d60d2588ecc49deba1bfcbc8043df0dmv2.jpg") center/cover;border:3px solid #000;filter:grayscale(100%) contrast(1.2)}
 .foto-block span{color:#fff;font-weight:900;letter-spacing:2px;text-transform:lowercase;text-shadow:2px 2px 0 #000;background:rgba(0,0,0,.45);padding:6px 10px}
+article p{text-align:justify}
