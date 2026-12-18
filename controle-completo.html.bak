@@ -1,0 +1,19 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>controle — zona negativa.</title><link rel="stylesheet" href="style.css"></head><body>
+<header><div class="logo"><a href="index.html">zona negativa.</a></div></header>
+<div class="layout"><aside><nav><a href="index.html">início</a><a href="sobre.html">sobre</a><a href="critica-musical.html">crítica musical</a><a href="noticias.html">notícias</a><a href="textos.html">textos</a><a href="fotografia.html">fotografia.</a></nav></aside>
+<main><article><h1>controle de parâmetros</h1><p class="meta">painel interno — selu &amp; tharnmir</p>
+<p><strong>Modelo:</strong> Cyberpop monocromático futurista</p>
+<p><strong>Capas:</strong> fita 110px, grayscale contraste alto, título branco</p>
+<p><strong>Menu:</strong> lateral, letra de terminal bold 17px</p>
+<p><strong>Cabeçalho:</strong> só título</p>
+<p><strong>Cache:</strong> desabilitado no HTML; CDN GitHub ~10min</p>
+<p><strong>Posts:</strong> 7 publicados (2023)</p>
+<p><strong>Repo:</strong> Murcilago/zona-negativa</p>
+<h2>categorias</h2><ul id="cats"></ul><input id="newcat" placeholder="nova categoria" style="font:inherit;padding:8px;border:3px solid #000"><button onclick="addCat()" style="font:inherit;font-weight:900;padding:8px 16px;background:#000;color:#fff;border:3px solid #000;cursor:pointer">criar</button>
+<script>
+let cats=JSON.parse(localStorage.getItem('zn-cats')||'["literatura","cinema","notícias e opiniões","música","ficção, crônicas e devaneios","ufologia","sci-fi","series","poesia","tecnologia"]');
+function render(){document.getElementById('cats').innerHTML=cats.map((c,i)=>`<li><strong>${c}</strong> <button onclick="delCat(${i})" style="font:inherit;cursor:pointer">excluir</button></li>`).join('');localStorage.setItem('zn-cats',JSON.stringify(cats))}
+function addCat(){let v=document.getElementById('newcat').value.trim().toLowerCase();if(v&&!cats.includes(v)){cats.push(v);render()}document.getElementById('newcat').value=''}
+function delCat(i){cats.splice(i,1);render()}
+render();
+</script></article></main></div><footer>zona negativa.</footer></body></html>
