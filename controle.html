@@ -9,4 +9,11 @@
 <p><strong>Cache:</strong> desabilitado no HTML; CDN GitHub ~10min</p>
 <p><strong>Posts:</strong> 7 publicados (2023)</p>
 <p><strong>Repo:</strong> Murcilago/zona-negativa</p>
-</article></main></div><footer>zona negativa.</footer></body></html>
+<h2>categorias</h2><ul id="cats"></ul><input id="newcat" placeholder="nova categoria" style="font:inherit;padding:8px;border:3px solid #000"><button onclick="addCat()" style="font:inherit;font-weight:900;padding:8px 16px;background:#000;color:#fff;border:3px solid #000;cursor:pointer">criar</button>
+<script>
+let cats=JSON.parse(localStorage.getItem('zn-cats')||'["literatura","cinema","notícias e opiniões","música","ficção, crônicas e devaneios","ufologia","sci-fi","series","poesia","tecnologia"]');
+function render(){document.getElementById('cats').innerHTML=cats.map((c,i)=>`<li><strong>${c}</strong> <button onclick="delCat(${i})" style="font:inherit;cursor:pointer">excluir</button></li>`).join('');localStorage.setItem('zn-cats',JSON.stringify(cats))}
+function addCat(){let v=document.getElementById('newcat').value.trim().toLowerCase();if(v&&!cats.includes(v)){cats.push(v);render()}document.getElementById('newcat').value=''}
+function delCat(i){cats.splice(i,1);render()}
+render();
+</script></article></main></div><footer>zona negativa.</footer></body></html>
