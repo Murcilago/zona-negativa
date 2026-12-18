@@ -8,7 +8,7 @@ async function load(){
  for(const q of queries){
   try{
    const url=`https://news.google.com/rss/search?q=${encodeURIComponent(q)}&hl=pt-BR&gl=BR&ceid=BR:pt-419`;
-   const r=await fetch(`https://api.allorigins.win/raw?url=${encodeURIComponent(url)}`);
+   const r=await fetch(`https://api.codetabs.com/v1/proxy/?quest=${encodeURIComponent(url)}`);
    const t=await r.text(); const doc=new DOMParser().parseFromString(t,"text/xml");
    html+=`<h2>> ${q}</h2><ul>`+[...doc.querySelectorAll("item")].slice(0,5).map(i=>`<li><a href="${i.querySelector("link").textContent}" target="_blank" rel="noopener"><strong>${i.querySelector("title").textContent}</strong></a></li>`).join("")+"</ul>";
   }catch(e){html+=`<h2>> ${q}</h2><p>feed indisponível agora</p>`}
