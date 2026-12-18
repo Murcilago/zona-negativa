@@ -2,18 +2,7 @@
 <header><div class="logo"><a href="index.html">zona negativa.</a></div></header>
 <div class="layout"><aside><nav><a href="index.html">início</a><a href="sobre.html">sobre</a><a href="critica-musical.html">crítica musical</a><a href="noticias.html">notícias</a><a href="textos.html">textos</a><a href="https://photos.app.goo.gl/vPGDRWNw2Jxw6qdF6" target="_blank" rel="noopener">fotografia.</a></nav></aside><main><article><h1>notícias.</h1><div id="feed"><p>carregando feed…</p></div>
 <script>
-const queries=["tecnologia","inteligência artificial","segurança da informação","meio ambiente","astronomia"];
-async function load(){
- let html="";
- for(const q of queries){
-  try{
-   const url=`https://news.google.com/rss/search?q=${encodeURIComponent(q)}&hl=pt-BR&gl=BR&ceid=BR:pt-419`;
-   const r=await fetch(`https://api.codetabs.com/v1/proxy/?quest=${encodeURIComponent(url)}`);
-   const t=await r.text(); const doc=new DOMParser().parseFromString(t,"text/xml");
-   html+=`<h2>> ${q}</h2><ul>`+[...doc.querySelectorAll("item")].slice(0,5).map(i=>`<li><a href="${i.querySelector("link").textContent}" target="_blank" rel="noopener"><strong>${i.querySelector("title").textContent}</strong></a></li>`).join("")+"</ul>";
-  }catch(e){html+=`<h2>> ${q}</h2><p>feed indisponível agora</p>`}
- }
- document.getElementById("feed").innerHTML=html;
-}
-load();
+fetch("feed.json").then(r=>r.json()).then(d=>{
+ document.getElementById("feed").innerHTML=Object.entries(d).map(([q,items])=>`<h2>> ${q}</h2><ul>`+items.map(i=>`<li><a href="${i.link}" target="_blank" rel="noopener"><strong>${i.titulo}</strong></a></li>`).join("")+"</ul>").join("");
+}).catch(()=>document.getElementById("feed").innerHTML="<p>feed indisponível agora</p>");
 </script></article></main></div><footer>zona negativa. — <a href="controle.html">lumaora</a> ana ana seluana</footer></body></html>
