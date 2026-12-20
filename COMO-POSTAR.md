@@ -26,3 +26,6 @@ Guia para colaboradores. Um post = um ficheiro em `posts/` + um card na home.
 - Tudo monocromático, negativo de filme
 - Título branco sobre foto escura
 - Sem resumo na home, só foto + título
+
+## Por e-mail (colaboradores)
+Envia o texto com assunto `para o blog: categoria — título`. A revisão é a cada 12h, com correção só gramatical; remetente não aprovado vira rascunho para aprovação.

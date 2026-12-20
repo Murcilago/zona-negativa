@@ -1,3 +1,6 @@
+# Gerador do feed de Notícias — Zona Negativa
+# Busca 24 temas no Google Notícias (RSS) e grava feed.json (5 itens por tema).
+# Executado sozinho pelo GitHub Actions a cada 6 horas; ver DOCUMENTACAO.md.
 import urllib.request, xml.etree.ElementTree as ET, json
 queries=["tecnologia","inteligência artificial","segurança da informação","telecomunicações","redes de computadores","meio ambiente","sustentabilidade","gestão ambiental","reciclagem","astronomia","ciência","filosofia","música","heavy metal","idade antiga","arqueologia","ufologia","ocultismo","literatura","poesia","astronautas antigos","música minimalista","cultura do café","Viamão"]
 out={}
