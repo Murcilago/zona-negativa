@@ -1,8 +1,16 @@
-<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"><meta http-equiv="Pragma" content="no-cache"><meta name="viewport" content="width=device-width,initial-scale=1"><title>notícias — zona negativa.</title><link rel="stylesheet" href="style.css?v=1797732153"></head><body>
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"><meta http-equiv="Pragma" content="no-cache"><meta name="viewport" content="width=device-width,initial-scale=1"><title>notícias — zona negativa.</title><link rel="stylesheet" href="style.css?v=1797732350"></head><body>
 <header><div class="logo"><a href="index.html">zona negativa.</a></div></header>
-<div class="layout"><aside><nav><a href="index.html">início</a><a href="noticias.html">notícias</a><a href="fotografia.html">fotografia</a><a href="escritos.html">escritos</a><a href="critica.html">crítica</a><a href="musica.html">música</a><a href="sobre.html">sobre</a></nav><a class="foto-block" href="https://photos.app.goo.gl/vPGDRWNw2Jxw6qdF6" target="_blank" rel="noopener"><span>fotografia.</span></a></aside><main><article><h1>notícias.</h1><div id="feed"><p>carregando feed…</p></div>
+<div class="layout"><aside><nav><a href="index.html">início</a><a href="noticias.html">notícias</a><a href="fotografia.html">fotografia</a><a href="escritos.html">escritos</a><a href="critica.html">crítica</a><a href="musica.html">música</a><a href="sobre.html">sobre</a></nav><a class="foto-block" href="https://photos.app.goo.gl/vPGDRWNw2Jxw6qdF6" target="_blank" rel="noopener"><span>fotografia.</span></a></aside><main><article><h1>notícias.</h1></article><div id="feed"><p>carregando feed…</p></div>
 <script>
+const capas=["4b1828_0591512d73c94a8c9ce75b2954aff39dmv2.jpg", "4b1828_0f5096de48be43a89d819ba962a8040fmv2.jpg", "4b1828_47a185a9c7b545108cda23aa636ef106mv2.jpg", "4b1828_5d60d2588ecc49deba1bfcbc8043df0dmv2.jpg", "4b1828_6583efdda9e04e7691adb53198f9dcd2mv2.jpg", "4b1828_6d1d53a7519f4a7094416f0384567ea1mv2.jpg", "4b1828_930c49cdc847480991beb51b8977df0cmv2.png"];
+const esc=s=>s.replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 fetch("feed.json").then(r=>r.json()).then(d=>{
- document.getElementById("feed").innerHTML=Object.entries(d).map(([q,items])=>`<h2>> ${q}</h2><ul>`+items.map(i=>`<li><a href="${i.link}" target="_blank" rel="noopener"><strong>${i.titulo}</strong></a></li>`).join("")+"</ul>").join("");
+ let n=0;
+ document.getElementById("feed").innerHTML=Object.entries(d).map(([q,items])=>`<h2>> ${esc(q)}</h2><div class="news-grid">`+items.map(i=>{
+  const partes=i.titulo.split(" - "); const fonte=partes.length>1?partes.pop():""; const manchete=partes.join(" - ");
+  const palavras=esc(manchete).split(" "); if(palavras.length>3) palavras[2]=`<span class="chave">${palavras[2]}</span>`;
+  const capa=capas[n++%capas.length];
+  return `<a class="news-card" href="${esc(i.link)}" target="_blank" rel="noopener"><img src="assets/${capa}" alt=""><span class="veu"></span><span class="marca">zona negativa. &gt; ${esc(q)}</span><h3>${palavras.join(" ")}</h3><span class="rodape"><span>${esc(fonte)}</span><span>zona negativa.</span></span></a>`;
+ }).join("")+"</div>").join("");
 }).catch(()=>document.getElementById("feed").innerHTML="<p>feed indisponível agora</p>");
-</script></article></main></div><footer>zona negativa. — <a href="controle.html">lumaora</a> ana ana seluana</footer></body></html>
+</script></main></div><footer>zona negativa. — <a href="controle.html">lumaora</a> ana ana seluana</footer></body></html>
