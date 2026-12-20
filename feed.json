@@ -1,53 +1,49 @@
 {
  "tecnologia": [
   {
-   "titulo": "O que é a singularidade da IA e como saberemos se as máquinas se tornaram mais inteligentes que os humanos? - BBC",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9Lek5DZ2FpaHBvSVltdjBmNEl3anliS1lLc3h2S3FyLWRtVDVrWS1QZzVTQklOSVpnd2I3aC1UZlpyemVlY09CVE5iVTJBaWtyOUdfcFpXejlqVURpNFg0X3p6ONIBaEFVX3lxTFBCZURuOE1PYWhadUp3QklXM1pQcmxheTBNN3Z5NGdybzZqbGxOOHpmVm83Vm85a01OY1paVkxLNFFnbjJWSVZCa1RSTWdoMWRkbVBtLTREUXVrcEh5emZVQzJ6Yk80Q1hT?oc=5"
-  },
-  {
    "titulo": "MCTI propõe carteira de R$ 138 bilhões para ciência, tecnologia e inovação até 2031 - TeleSíntese",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMlJEN2RJX25PMXhLUzZKNDBkcXdCZ1M0OVljWC1nMExhWUdmZXU2ZmxIcWlRajNQVzBJRllKeFZpZG1uTk9yTXBBa1Vja0hNcXo4OW1UQkY5MUNNcE1FS3pNZFNTR2UxWE82ZldMNXJlcWx3TmdLVTBYbFJJQ0NzZ3h6SFI2cG56NFU0YUJRQ0o3cVNFUzZmeDVmU1hNbXdGYzR2ZndwbDM0ajlrMXc?oc=5"
   },
   {
-   "titulo": "Como ferramenta de IA está turbinando ataques hackers: 'Caos na cibersegurança chegou' - G1",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOVWRxZGs5ejJWMm1lNC1DTVZuY2V2VjF6RVhTMkhvejhSZzhPT1pMcDFJTnJFNnVEQU4yS0dQQk4wcF8teEV3ZlZ2OHR2cDNZLVhpdzJXbko0RDlJRTVJX0J1Zjl3M2prNEtJeGlPVXVGVHhvcXF1UF9qVTF2V1pybUM2Rm5qcW10d3VuN3A0N0VGdi1GWlltRjFuN2pjQ09kZ3Fad1MxODl4dVhtLVdFeFptcC1JZ0IwcU9zUDlqcHBRTDNIYUJFNzZ0dG0yenFmVU5hcXlZZ9IB5gFBVV95cUxNVGpYZ1lvOTV1alF2TERSbGVzd2F0SXV0U09YT1h4OEM2TmR6bWdJZDloNTdwdi03Y0tUWlhvRjdWQTdMMEtYOEUzZ2xFal9hcHBuVUJvbWFiNlNBTHZiU0dxSk9YaXpWcGVVY2pSaVZDbkhtS21LeC1STG1XRXNQcnRxb29fM3hwTk4tY3NJakNVaC01OVBVRDVyMVU4eEwwcWZuYy1kbklHRzFYRE14Rnd0bzdLQm41TjJoc3RKM1d0b2QwSjhVU2cyTXlTNTl4TkxsMDFaMFRGVHdROXBGd2FQUTFmdw?oc=5"
+   "titulo": "Vice-reitora leva Unisc a debate nacional sobre ciência, tecnologia e inovação - GAZ",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeWhVTzFoYjlTbVNzclBFUTh3SW5IWGh6Q05EbW1oY0E5Z3Y4NWREdm4wMTJEaHZLVVhoc2dLQzA4ek9CWVBPem5uYndvVlc2VXp1ZkkzWmtEUTh5amU2Y1ZpVmVPNEpjZzc1ejhGS1E2QnNONkREejdzc2tIVjhqS0RPbTJBVU5mcDFJajNva0NJMzNYZTFsRGZFWGR5cHM?oc=5"
   },
   {
-   "titulo": "Edital oferece R$ 50 milhões para tecnologia de catadores - UOL Economia",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNmx2aEIyekdrZ05Pd1o5VE03RnpESmxGcVc4VmpjbkdyLWh5M3hTekw2aTF0Zks2UnlSbm1pMjBob2VHNFNhQk9JbW1ObHVYY2w3UGVBc0tWTUp0ZGZQVDBKWkx5RUJVX3h0VldFOUdCSmZHdFlkVU5aa0F4M2NJai1FRGpMc0g1djBoTVkxSWFCRlJjdERTa2NZZGhfU0M0c0R3eUdzTVFaeTVEOGRmQU5uaVNwWm8x?oc=5"
+   "titulo": "CNPEM cria biossensor 100 vezes mais sensível para detectar Mpox - Band",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVzZiX3o1SDc2b2pqLWhFUkdPNGo1VWR2UEg3Si1OYkFCbVJFTUJKenA1SHZ0NE9ZdDRzNVE1WFlZQTFQeXcwWE5YdkQ2TTE3Y295STlaVktVeWhCUzdvWnQ0YzZIYUszR2JsQ0FzOXpqeW5odkwta1FwT1BPdmlyWFRLTEJrREtrbUdrYjRqX0RXTERvX21uU3FQYjhpMXFtOWJCbUd3UldaOEd5eUE?oc=5"
   },
   {
-   "titulo": "EUA restringem exportações de tecnologia a 47 alvos, incluindo empresa em São Paulo - VEJA",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaUhsUEVHYVVJZzNBVGRRRW9zdXA5d3lEb0xacUg4Q24yVjJpS2huRUhxeS1QUzA4cXJLbVNMemZ2aEx5R1J1TXNZbzZxTk9IdWEwSUk4LUJtaU1jbExWZDQ2YmFIVEF5S0R4YkhoTmNzTnliVHJxWEdqZFBuUkhaXzktd0ZHT2ZLU2NqNF84V3FtWTR3V0NFYTE5dmM1SWhTbWRYTWNsNTNHV0dfbzc0d0pPZE1kdXVzeVE?oc=5"
+   "titulo": "Empresa gaúcha de tecnologia é comprada por grupo do Paraná - GZH",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOYnZzTHRVWTJ2LVRObXByVGEtMVZVUWFkTmFXZmhkd1Nyand6RkJ4Q3RqUzR0Tmt3MkJWSGtFd25WQlVPNnFoV1dBNTVRdXh0VndZaXZFVG9BX3dVTy1abEZVdVNMd3FMWGs3Z2hYMlhERVdjVTlrSWFtQlJfc0RQTWt2MG1UV1NIeldnMmtSaUJ0NGhxLXhFMmFHV2NfRVNIY3l6dklDeWJQTDNBWlpEWkZ5NVhCTzM0V01GeS10MGJod0doN0g3VFdSX0p2Rzg0TWR3WkxwVzJWMDVLYkVXUkFlbkN2b0t1WkZoQjJRbzhvXy15?oc=5"
+  },
+  {
+   "titulo": "Balanço 2026: Jundiaí amplia acesso à saúde com investimentos em infraestrutura, tecnologia e atendimento - Prefeitura de Jundiaí",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPbmZXQlhURVNsUHRwMTNpbXJFM21DcERuSE5XT3lTWkoySDN5NW10clZ3Tng3Z1cxMHFxNXoxR1l2c01LRjFVNktxN3FuMVlhT3IzcHdHeTgtQUFNdm9tUElBSXhHRUJTMHloQ3JGRzdOSDhpNk1ucjhLeElsXzEyczcxbEUtckhteXptc2Q3U1lxZ0NFTjhtYTRsNWdPdnd2RFZDaUlMYV8yQWFVdlJJY0JfM1pOdTZEVDFnRjJJaTRwNXM5TTIwbjVEZ2pUZXBhUVR3Y3RneEVtU1VmSnlzX2VidWU?oc=5"
   }
  ],
  "inteligência artificial": [
   {
-   "titulo": "Lula diz que país dará salto em Inteligência Artificial até 2030 - Valor Econômico",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQVdyMGhsOVN0RjA0ZjJqSllkMm0xWHRHcHBtMWUwY3RNWUF0WHJtZk5McUpzS2dLelNHaGtaeHRzMS14dXdydjIzbjA3by1CaHh3N2U3M0hmTmdTTVFxNjZwV2NLdTF5c0phMVJITnl2cjh0SmhpekNtOTFPZU52a1ZpT2xtZ3J2V3o1a19hdkhCUkx1RDdLLWhleEMwRHAwcWVMOGxKLVJxTzJpN2p0d0ZDT2R5azg0MzVuRmRPY9IBzgFBVV95cUxNZVE0Z0cwcjkwUlhXUXQ2ODVaZDhDS3Z2S0ZDdzlMWFExV3Nrc0hTb1U3NEZTLXdoWTBwQzM4eVp5RlNhaXB6dG1EZ1hfZ29QZnhPMlpYMmFJRzBOWnJTOHpNeGtZWnBuMnVMNVhsQWctMS1JUVphM1NFYnY2SXFHOWdFNlM5YTA0M0FhR1lNVldva3psNjdpdWQ3aWZKREI5ZnJ5d0lpUFBqZXRfaENQenFRNU5NdVlrRUpTSGVQRldJRFNfXzJTdkFUXy13QQ?oc=5"
+   "titulo": "Viagem de última hora? Veja 4 prompts de IA para buscar passagens mais baratas - InfoMoney",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQM2RVVW1KcDhEbm5wMlZmS0g2cmdESVVpaDV1YWJHQW1rdWdkMjl0R3pwbEZNR3oyTHNxMUZYeDQ3QmRTYnJqY0p0bXVlZFg1VjlhdlkxUjkwOWUxZ3h0RHFhckhWRHNIZ042aTNpZVdyZlB1UzV0RFh1RzlZWnEyd29fbmJWdVFuSklRZldVUXlLYmtTUVlINGZUSXZVTGJKbWtqMHVSZzRCSTFIaEZDZmxjME8zN3g3UXVObtIBwgFBVV95cUxNOE9mZFA5U2JQMEhVaFA1UlBzZHJGTTRSN3BWNEM4YU9vWTRyR1k3eU1mOGtieEdWbzQ2Ri1HU29EWlZObFMwZ3FLWjNHcnhCRGFfMkdYMlgzXzVHLWNsVFBnU3U4R0FjWTJweGkxRlJieURwN2s5a09vZU9XNjBzTUNfMW56SEdBMUlrY1hEQ2prUk9VVHNmbDNINEtSYUlwSDhYaGIxTjRfMzFSOVRXYTQxM0E0OFJzSFgwZVFZbUVwZw?oc=5"
   },
   {
-   "titulo": "Lula cutuca Trump sobre IA: 'Quero que fale português e faça o L' - UOL Notícias",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSzIwVS1yczF1TVhOU1FSVDltTWc4by1ZNnVNZVlpV2FGdDVzZkVoNjBYMnVnb2tGcm9UTnN3WWY4V2thd24wQk54LW9vcHNmRE5WRFdWVGJMY2pxMWNWWmlac1JGdXZJblhyLU5yRHN6TXJSOGpDeUVydUJ5bGIyVGVINDRuUXM0MTJCR0J5Q3RLdy1IRklaeWRtRW1hbjU3cW1GVzRFSGctbXhZb1AtQm9mR2tzbmxTTnR1QnpWejkxRktoOHZzaXlqVlA?oc=5"
+   "titulo": "Agenda de política: Câmara e Senado devem votar regulamentação da inteligência artificial - Valor Econômico",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZFYzMFJEcF9LMjYzcWNvWDQ3THNuNHgtX1hjYlZqVnpRUGt6c1VnYlNHMHB2VnBOUXFTdEdfYWE2dGQxWDl3Nm9MXy0teTcydWxpMnhVdG5PdFhWSkRmZldPeHRBd3ppczBKQmFBZ2ZIUTVoMnQ4cGhFWEU0Ynl2MXpBa1ZMa3VZdldqLUxveS1XSU45aGlJRnI2clpySmRfQ2hJbXJfeWE1Rnpfcy05Y2QxcGx6YkdXUzlrUEJFeUdtOGVWZHdxYkZ6bDVkYlIwYVJlV1cwanNENDFxY0M00gHuAUFVX3lxTE9PVmU5NzN5YnhtRjNEMUxPZzBlajhVa0JTUklXTnhDbHY1cDhHalRuNVVGT09vbmdNalJwRTdZZ1BHY1d4b2pDdTMtRE1TbnZlMkRFU1M3b1BJeEVtV0N5TmJZclZ2MWZlYy1waDB5OWZ1MWhkSHUyRmxBVzlpek1vMW03eXhXR2o0b1VMSlppVnpfTF9SVjZINzIxZG1BOTY1cnpvdTFqU3NuWE1vRzd6WUp0NmNuZEcxeUN4RDNZUW5uaTl6MjY1NUwxSEt3VkVEYlZUR2dkcU03aGFLUzllVUVaM2pBckVDdGRFSFE?oc=5"
   },
   {
-   "titulo": "Nóis quer, nóis vai: a inteligência pra lá de artificial de Lula no G20 - Gazeta do Povo",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE52bF9GTXZmWDRjNlpBQ2hhWkJqZFBVay1zTVU5MktKQW1LYldNUzBiQ05oRWNWZmxWbmhpWjhJVHE3bGVMUVlFOWdPcFI1U0pOOWVlaExuRU90QUxxUXhlWTNXVFo3eXptc1BTZ2dmbzlIUQ?oc=5"
+   "titulo": "O que o Congresso deixou para votar ainda em 2026, antes do recesso - Metrópoles",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNaVFqUmJuNjNhSFNEVUx4WF9za1BPaEhDbEdNTVl3ZUozUFlhWmVxX2pDZGdVQ1hZUHJGWlRvT2JwYTgzM01UcTFGeDFCbmE0djVSNW5qU1NYcFBxbnhBR1hkSVVWUDlwZ3hVY1Zsb1RhYWQydzNpQTZUNFdkUkQwWHh2OGNBNmtYaFRNWlRnRmk0YTZJVk1PcEM3S19fOXZGdUE?oc=5"
   },
   {
-   "titulo": "Bonecos e bichos de pelúcia equipados com IA podem ser capazes de conversar com crianças sobre sexo e violência, alerta ONU - G1",
-   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPU09qRUFZcms4aGp4b00wMHhOZmNKeE5peG9USHNITmVLRG5pTjJlY1NHZFAyTzd1UjFIa3ZqUW5ZclBtaVdGTmVILXY0czJ5bjc4R1dScUJ4TTBMdUdmUjNLWEJqcWptcEl1UEhnQTZEN0s4NEhaaklvYnhIOGh4Y3duVkxUQ1FHN2pWcFJybTJmb1dJMlBBbWxTdG9mT0hrbjhiOHFGNm1WWGVTV2Z0SGZrUmQ1VG85YlladEVzdkc4LUtjblhpZEd1VEsyREpCWjJ2N29tWDZZUm13dU02NndIbUpILXNSOGRKazBsS0xnajdLRG93cm11S2l0THhCT2J6S2IyajBHci1VYTdiZGh30gGgAkFVX3lxTE43Rm5jLVAyb3VVRC1EZC1DdVZoMHlnalVNUEJPS3lhbGhTVE1LR25HZTlNYXYycXQ4NUlldTNGS3M5MEthMGc5dzAxWjlzdFd6b2c3OU5fckoxbXo4ZG05OXJaamV6NGRJbUJ3eDRHLW1aUHBiRk5CNE9lSm52MGVlVWJrQlgtMk95U2xYVnNrWXRCV2VzOWptZjNWUDZKWUoyd1lxc0ZMS3ZOQk5TNXd6N3doWllNbFN4WkpYZDZmQ25JOThFQnNkRGFUWFNybE45TGpTYzB0YlI3R3RHZktyaGlvYkdtTWdzaU1oQ1k1U09TQzRFUHVGb2lHU2hBU2dFR0IyWDhxSnhhZkhoRkJCSFBHQkowMGRQbFhkT3hlVA?oc=5"
+   "titulo": "Câmara pode votar na segunda-feira projeto que regulamenta a inteligência artificial - Portal da Câmara dos Deputados",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOOEtrVTN6RnhmS1lKd1lZdVR6cmVnVDlBa2xDTzlMOVdQWk1EWWJOckNhV1M5SlpXR19tQUItZHB4YmlXYkh4YVlSR2lvQTdRUUdPUTRUM3VmMTh6VHR2WG0wZ0xobi1OVEpfV2VXMDZrYWtsTmd5NUNOdmJSOWJfemd0R0JHQTVLRzcyNnlhLTJxUlNhckJ6aGZXSGpxNEI0QzVBLVUyREtJeUdJZllVNWRTWnNXa3V2eEwzLU9MblF2LVBjUEE?oc=5"
   },
   {
-   "titulo": "Como desconectar o agente de IA Muse do WhatsApp? Confira passo a passo - Estadão",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQd2JOd2hhQjY2SWRRelFYekhzemw1MjltWVhrTXJGMTRuam00NUFUSFE2bTQ4SE5mYkhBX2lEczVQQlVMY2k1b1FZNm9pS19fZkpIbW13WVBsOW1JZ3VscGw2REZtOC1tMU00ZlRzSGpObmxSTFZKRmJTa3pWdDctSlp4NUh3TjN5MFd5VVJUQ25LTmhNa0o0M0VHanp5UFRYcUF3OV8yZ09vLWNiUk1KNkdrUGJVYmNBMElUT3d6cWxUZ9IBxwFBVV95cUxPeC1mZUYzeE5oTHE5X3RuNGdNTkoxd2ZmMF9xczVSS1V1NHdpbE9JanlOV0M5QUFDblZFcFpteXlkSVB0b253aFNGUi1MdkVZeUxGVzZzVTRRcHRndlA0cHRJUnFaUlp3dFBXZE1NZ3RoYlIxQkF3cnZtcF93cXpMcGZBS19QRFZ3M05OQWdzTVhUczFreGMtVEtwQThRYmdhR0ZRcGFuazNnWl93SlJBUHdURWt3YWF1UlZPZjFkaHpfZjhvV2Nr?oc=5"
+   "titulo": "Inteligência artificial ameaça senhas e segurança de celulares, aplicativos e contas bancárias - A Tribuna",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOSXc2SzRQbTl4azNVUHUwdWxFbjN1MkZMekM2aW5zZXMxVWwwcGF4QWVtQmxGZ3lxQm84TWR1ek44WXM4bHdSemJxejNOMmVFQlcwV2J0WlNqMlV3emdBMUZoX0R4anA3WTJlQnYzUjFCUHVOaUs0X01fOWM0LWNzeGVLek42emlYQlczY3J3VEhfbW5KdUN3TWstd3N3aWJGTUxMdFU5WlQ1RlQzV214bUxOX2JOX1FDWFRyXzZiYV91QXFRdGxqR0RPRGxVZ1dILWR0V2VTWHhaaGltNFA3aklFVmtvVXJrUkE?oc=5"
   }
  ],
  "segurança da informação": [
-  {
-   "titulo": "GSI lança pesquisa nacional sobre maturidade digital e cibernética das pequenas e médias empresas - www.gov.br",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQYll4UmVxZExtdk9UQ0xyZU9DMTBuQWIwM0FLaFF5WHZnZFFEMVhpcXZJcTJmbU1XdFFTbkd5Z1NGaTRSMkEzWURlUllmTUxZWnVsWGpqN0N4dHQ1NHhWeXNwQUtOSkZGQ28yV3lrY29oa0FqX1Y2dXZuVjAxeFpwUlNQU3RUOWQ4dFA3a19MamNBUW5nZ2c4c01VbWMzOTVYOElKajZNZWxLMlk3alh3U2J5YUJTNlU0QlJVWXUzZ3RoRGJ2bHhneVI0dWx1TEJONkhNZHpLeHphQmN2Ti1LbWVXZWpfWE00NjZwcmxUUVRzRk0?oc=5"
-  },
   {
    "titulo": "STJ reforça proteção contra ameaças cibernéticas com nova política de segurança da informação - Superior Tribunal de Justiça",
    "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQYm9VblpXTDJFSElNV21zRTR3emdCRUpyRGJnU3gzdDVtYXZvQkMtNmJ1RUZ1clBsWnVib2dTMkp4SU5Na2YyUllJNnZXMnExaHNNTjRNeWl4RHUtTkFkZ2RUakp2dGFVQkp0UUg0WFp2YlpTSlhPUUIzdFpWMnUteU1nb21GdEhrVi00aVd6dXVja3FPSGdmVXBwU2lLcHptNnBmdFUwZU1TREMyMUVyTjVScE8wOWFDRVotaUEyNkZjS05YRWxuYUY5TGNFeUFjZ1hxZUlabmNfZVg4a1MySHJPZmpYdHRMN3gwVzUtWFVfT0NvNU1mR0lNWGFvSGxRN3FORVpPVWFwdw?oc=5"
@@ -63,28 +59,32 @@
   {
    "titulo": "Por trás de cada clique, um cuidado que você não vê - Serpro",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMFBLVUl5VWVSSnl0clRzdzAyRHA3VE5jeEt1NktzQzVfTXhaZXllOUh4UHZ3VF9QRjdjMDJPOFVsRWw3UURGN1ZJZUU4VXk4QTJtRkxxQ1c4NlFmRXdpVjRPa0tDeUh4Mm5DSzZJQmwtYWhMWHBmMjY2UGRKeWRUTFNGMjg?oc=5"
+  },
+  {
+   "titulo": "Uso de inteligência artificial desafia segurança e proteção de dados - Consultor Jurídico",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQW5JenMyOG5zSkhHWkhPVGxMaGliMjlOdklfMmlDS1RCXzZlenJHbHpMbHFfb3hSYkRFWTRVbGx6UVZWNDI1bjhreU1TLWtjcFRUWEVKRWdWSHVXQ19iNC1lZUJ5OGt4T3VQWDI3N0lBNFIyNThNbUdfQmNUNXp2eFVqX19EM2JWR2tNWnVqdno1MklKMURzT2J5SkFXeE1p?oc=5"
   }
  ],
  "telecomunicações": [
   {
-   "titulo": "Funttel destina R$ 1,43 bilhão à inovação em telecomunicações - Agência Brasil",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNU2tvdnAzekY2Y0wzN05ZdVBqT1FFSzhkZ0o3dlRGZDZuQ1FjbUp4T2haY1dzbFdpZ0JZT2JTUFJCQVVId2lCM25tQW95OWRHRFI1NDA0TEdYZFd0UG1YN0wweGYzX01fUjg2alN4TnYyV2xFTDM0YnNjZVlSeG9PZGNFdkgxODkyRFlYaFRrcVdGc2ZGSFE2Z0RkWTZrbXFEMVFzNzU3TmZLdE1qbHpHbnhmQU9IZw?oc=5"
-  },
-  {
    "titulo": "Os temas que marcaram as telecomunicações e a cobertura de TELETIME em 2026 - TELETIME News",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE85eDlOWlRUU1B6Y3NTU2R3ckQwbHpLeHBuUTh6aC1Ob2FKMFI5alQtUE9zY1lXQ3NrcWdYS2IxU2s0ODNJWWxwRXZhMUZCT0hlVEVJYnk0RWlZRXZhSjZWVU9CWE5TM1Zo?oc=5"
+  },
+  {
+   "titulo": "Funttel destina R$ 1,43 bilhão à inovação em telecomunicações - Agência Brasil",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNU2tvdnAzekY2Y0wzN05ZdVBqT1FFSzhkZ0o3dlRGZDZuQ1FjbUp4T2haY1dzbFdpZ0JZT2JTUFJCQVVId2lCM25tQW95OWRHRFI1NDA0TEdYZFd0UG1YN0wweGYzX01fUjg2alN4TnYyV2xFTDM0YnNjZVlSeG9PZGNFdkgxODkyRFlYaFRrcVdGc2ZGSFE2Z0RkWTZrbXFEMVFzNzU3TmZLdE1qbHpHbnhmQU9IZw?oc=5"
   },
   {
    "titulo": "STF invalida exigência de licenciamento ambiental para infraestrutura de telecomunicações em Rondônia - stf noticias",
    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTDZLdnZObTl0bnNCZkIxWGpSRVRQOU1HQW9oNVNIRDdfcVViOC1GTjVBcXlUSFFkV1FjSTRDQU9nUEVMTlJ2UmFzSFRyb0JFQ2JWZ3g4MmpDVjVjc2Vtd2VqaVdraUVGRER4VGVDYXB4RVVuRGxYQ0R5TzBGanhXRmdYRFFpcDVHdG05SkVsSXlvdDNNOEREUC1BVVNGUUhIbFNSYlVUSXlKWk10dUQtNUNrOFBGazZWUlBSMEJkaGpTWDJ1bm5oT1ZZNXJyUEdITTc3RXhsLUM4Q0M3?oc=5"
   },
   {
-   "titulo": "Anatel inicia três consultas públicas para aprimoramento da regulamentação do setor de telecomunicações - Governo Federal",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQcVVsZ1h4MURaeThBQWczYXJ4NEMwd21Lc1pMUnNFTDBXOEhGUUhjNG8tMkQ4eDNzWkk2MkpnVVpzREtOZ2JOeUROWWd3N3gwaXRpMEZyMENESnYtT3g2R3RRVVVLOUdwa0tJU1l4MU9Ib0N3RWlHWGVzbmNnbDk1dzM4RFR4Rmk2Zk8tQlBQYVNldFNPVjlCUi1RS29FSDFqX3pBRS1VVlFhWUdmMWstcEVRX1J3ankyUGhGN0FJTDNYQ3dFSGhyNjV3Yl9LTWxJajlzaHREU21Vc1J3U0M5Umg4RGdMclNH?oc=5"
+   "titulo": "Nova lei do compartilhamento de postes busca ampliar a conectividade e melhorar a infraestrutura no Brasil - Governo Federal",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQR1I2b0V4VGdmV3ZZaktrX2JwUXpsd0VOOWtmYWFyQjgtbnVQb3FXWnVwdi0wZDU4dGlaTVRsV2x0d3NSRUh5VlhKTGEtNEZUVUpTUVJEVTBVLW9KTzRhcTFIcUhmSzFsWmk0cTJEZ0lWdmJXaXBzSDVtaXdkSS1FcnN4TDBNLUR3d0wwZG1FOUdlTTM4ejJuUUI2LXdsSURzYUo2YWE1emxtMFRkZWh1b1FwQjdmdmdYZlVRSTlCY3BTYXp2RFZFSkRxUFJna29DWkd1eHN2LWc5RDFvdHBSOTVRRXVzZW9IYTNGa3Rsd3I?oc=5"
   },
   {
-   "titulo": "Freire prevê concluir em 2027 análise das diretrizes para uso de IA nas telecomunicações - TeleSíntese",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZkdHVXVGSVJKMXNkdGZqM0IwT1JxLUZleFdNZ3JvWUkzQ1FPNi1teU5mX2NsVTZZTm04WmlPZFJuVFB3YXhWVjRUN01BaXc1dy1rOVFJZU95VXl0a1hlT0c4Z1ZEeDhoZXpPbHY2XzJ6SUQ0OVdvS0ttYUxNZEZRczkwVDg1RVlxZTczOEJ3dFNWQndqeUhCdzBHWFdfWWx3alhBa0RkckppWl9zdlI4VW0wZFhvdFU?oc=5"
+   "titulo": "EUA fazem “mudanças significativas na supervisão” após falha nas telecomunicações da aviação - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1OQ2szcnJfTGlGdFN6M182YVdZSUtfSDR6V2d1MUwyR21RSnVJMXVfS3hzQ0tTYjB0dGNrSWNoalVJREpaYm54LWVoQ3NDM1VhdWZmbVN0RTVuU0tYUVNHN0syTUNra3h2VXdMYTgySGhJWncwZElV?oc=5"
   }
  ],
  "redes de computadores": [
@@ -97,60 +97,60 @@
    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQakZFdV9nQ1pBUlFKMVZ2UWJwSWJNNDBhVWdpelFmTm9GZGV4YXFseVRpRG85clBrYTFpQXVpcDVwbWh4YmdfTGM1c3g0TnUtZFo1ZXAxNWhOSGdpT1VJQ29yWkdOUS1PQ1JXNDhzUmdmb1hiWEFwTVlDT05EWEdPRlZyWXAyUXd3R1ZrRWlKZE1RampGTUtzdXdwdWVMUDZicmZpTnJZZ2dMSlFDSDN0eENBc3VYZmhLQXVQeTd6ak1QOXQ3WXlwNkJQVUtHUm9HV3VGWjFB?oc=5"
   },
   {
-   "titulo": "Curso online de Instalador e Reparador de Redes de Computadores, com 200h, abre vagas gratuitas e oferece certificado - InfoEducação",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNRWtZRGszUFNuazJxbWZ6WEVGc3AtYmROb0dhMnNTMkNVVkw1MUE5dkVOeGduYkN0Z2dFWldiRFNZZVFpd1hiWTQ4eXdlTERVdEltUXNyTzNxQUlZUUNHcjhWZnoyVmluYUF4ZFRKYThmSHRfWUttTmZiSmVoWFNTSjV3UTJvZFRCb0xlMVdiU1hPVFlXZzVGelRlN3ZJOV80Z1Z2NjNEUXRUNTg4MGk3eVBkeUZzNWdZWVdyTVQ5Rk9NQmxxZC1OVjFBR09wM3JRWTlVenREXzFCcVpx?oc=5"
+   "titulo": "Grupo seleciona bolsistas de Letras, Ciência da Computação e Redes de Computadores - UFSM",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSTU0N3hfQkNjRDBFRnZabnRDQ0hpNlFvR211bWk3NkpaLTU3MFFMdG5NdEVhdXhIeFhCWjgxSF81cmE3dXFzdEpmeEIwTzBabnNZTGxodDZ5dDV1NG55R1JZMV9HUW1RaEp2NEdWdk9YTGRXQnZGQXJGMjNXZU1ES0ZpWVhwVHdxOV9kNXZEdFM0cEpxOGg5bmdfbXp5VVRZWWpnV2VmRzhwdlVhYlRUMEN30gG3AUFVX3lxTE5DWEEwR256cDdhdkg1ejBIcUV5c2w5MGFEOWhCSkh4NEtsX1FtQU1PVTNHRWFzd0MwR195WEdqMkg3Y3Nva0JQcjM3VU8tRkhhZElrUlZSTkdSaXVmWG5LZG9IeTJpRVQxUGVNRTg1LTQ2SElUMVZ0d0x1dnB3S0pRaWZGMzVjMFRvbVV1ZHZ5aWMyajJUM0VLTlYxWEpZbUpkRTVUbElBcnNHU3ZpOTdvZkQxVThXRQ?oc=5"
   },
   {
    "titulo": "Instituto Federal oferece 200 vagas para Técnico em Redes de Computadores EAD - PEBSP",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUTlzeGhDSlFRSUFtMm9CZFNJeG15Tm1RVFhuS2NlQXlYQTNYaDI4Y1M4SWpNSjdMZ2xRYm4yZXhjMF9kSV84QmtQSmNJUWVmUDl2WW05Rl91a1VJU1BSWkdUYmF5eWJzemNxcUZpMEg1TDNGSUNCVk9yNDVZZU95bmpVbE9sU0NFLTZfWmluN1ZlWl9FSWN6OXdnWG1BZmZ1S3c?oc=5"
   },
   {
-   "titulo": "Prefeitura abre inscrições para o curso de Administrador de Redes, em parceria com o Senac - Prefeitura de Sorocaba",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMDI3ZG4zR1JLb085ZmlhMnBBXzlhRXhXSVY1OUo1ODgzbTlJZVc5Q09BYkZNSXZoY1F4TjhOVXdvTnNSUkNGeXlIWWZJbXBtcFBCd0tBMVJTNHJzTjZsM0l2UlB1UjllMlNFQnY3bHVzMFdaVFR5R05nNnZCTFRUTXVOSm5PWl9vMHA5OVkyaWU2QV92QVB0Q0pYektQNldIRWZUbjJpX3phS1hJbXBNM1E3NlBqbGczZ1ZNcGtjWnFXRnVN?oc=5"
+   "titulo": "Curso online de Instalador e Reparador de Redes de Computadores, com 200h, abre vagas gratuitas e oferece certificado - InfoEducação",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNRWtZRGszUFNuazJxbWZ6WEVGc3AtYmROb0dhMnNTMkNVVkw1MUE5dkVOeGduYkN0Z2dFWldiRFNZZVFpd1hiWTQ4eXdlTERVdEltUXNyTzNxQUlZUUNHcjhWZnoyVmluYUF4ZFRKYThmSHRfWUttTmZiSmVoWFNTSjV3UTJvZFRCb0xlMVdiU1hPVFlXZzVGelRlN3ZJOV80Z1Z2NjNEUXRUNTg4MGk3eVBkeUZzNWdZWVdyTVQ5Rk9NQmxxZC1OVjFBR09wM3JRWTlVenREXzFCcVpx?oc=5"
   }
  ],
  "meio ambiente": [
   {
-   "titulo": "Mônica Bergamo: Wagner Moura e Angélica gravam vídeos para pressionar Lula por Marina Silva no Meio Ambiente - Folha de S.Paulo",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOeXMwRm9uRkhUZW9ING5xUXlLaGJ3V2lnaVVZN0JidF9SbDJ4MnRHY05kY1NOZ2N3WFB0QXZSaG1pb1E2MzFsaXR1aGtXQW9ZYnozdHVMNjVkdXhRSFdwenVZQ1FxRVZUQ3VJRlFrdy03Y25PYWNXcmUwNTdKTDIxQkVUYlJoVnlFWS1fUzdQVFJmMnRFcnBOMUtlNGVKS21rbV9TM2d1bDJaNUlDTklTNDlUd2pEa3VmNEU3T2pWcU9FaXJqVDItcjlMRkVJLUZWZ2tZNGVQNlEwTnBxTzdpNnpJbzVFcXFYcmd1eHI5aw?oc=5"
-  },
-  {
-   "titulo": "MMA e Jardim Botânico lançam catálogo com 190 mil espécies da biodiversidade brasileira e novo Livro Vermelho da flora — Ministério do Meio Ambiente e Mudança do Clima - Governo Federal",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPWHpEeEpjcWdoRnV6ZXFQUGxvYzB5cF82QTFmbl9Wbk1nLV9XM21WMXdXYmVLVVlxRTU0MXlVcWRYRng1ajJXUVFpYlVGT1VRTm8zbjNLNDZLbk5QLXJjSFh5aEtmdlNtcE9nQXF2OUlueFYzTWZLUF9ESnRtTkUzdjVvMjM4YWJ4anBnWkhrRlJoU2dGSFA0VXZ1cXBpNHpUMVNDRXRyX2htME55MXM3YWhrV1BJVUJEbEJBVEdCZjFrQkYyeHZvWVQ5eWRTeDd5enViNUE0RUdlcG41SlkxS0RHWGNtNlhLcmxOTQ?oc=5"
+   "titulo": "Governo Lula prevê 8 anos para pavimentar BR-319 e reconhece danos irreversíveis ao ambiente - Folha de S.Paulo",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQZ01xd3hkS090MTFHWDJRdXdEWkMzZS1rbk9MeWZOODdHQ1hqRTZqR3FMSlFzYlFBaFM1UmF5MEE4aGlCNW5lOE9EWGpmeURGTEVqb2F5VTU1dUcyOVNQdXVkaEtwZnVlcGpnVWpUNmVkZnNyTWVodmgxOHJUcDBOYkRLUk9BdlNRR2ZCUkxod3ZWaVhVRWg2MUFldDBONDhLMU53WHA4QV94eEVpNXVVcXV0Vmhjd0dnYlVBSUVDU3dValpLei1HY1phdzN2M1I0bWRCX1B3cENqRUNWaUE?oc=5"
   },
   {
    "titulo": "Canalização dos córregos de Imbé avança com denúncias de aterramento de animais vivos - Sul 21",
    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbnozY3FkbmJUbjFNa1hscFVpU1NQVlFKalhCVmxEZFdrQzBqRkE4cFBoSlZpeUp2ZUE2QTlSUUN3b3ppblFDa3hraXliYUtwLXVMeGpwYUJ0VDNidzRzcWp4c2lDRk9uRkNrTDZpMnVVMlJnWm9VUzljR1VWX2RYWm5nMjlHV3VtQXFUSUsxM3JBdVRQSkZra0MxVXlWaFpxbk9CTk5hYTVrQ21ZbWpNUmljRWE0RmpVSkRrekdHeXhkZTBVVmNMcFZmMUpaWjZsLUZSUg?oc=5"
   },
   {
-   "titulo": "MPF defende aplicação do ECA Ambiental nas decisões judiciais sobre meio ambiente e clima - Ministério Público Federal",
-   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNOG8tdGlvQ0FqeWVXbFFmRnFONG9YVFFCMEZrUE5zNjdPMGdHWmJoV2NZczhZMTIxWGV4cEZRVllUQmt5RVF5UWNWVHVxWXBNSUFONWRwT2d2d2N4WlRFc3pySWFSUGJBbmVZaUN3T04xSjFSUDR0M1MxQl9RNkEwb1ZRYTRXXzAwdEdLX1VfU3BHalhiOFJwUUxlR1JSWlpQUVZhd0UxTG1JWU1KMGRZSEtfWThjSlhJNGtaajZuMWNkZXByemp4MHRITG9yRFd2UjFOSkxxdEdkcGFtRWZzbWVmZHRETXBOSlBSSlFxUk03bHY4bElrdXJfSHZJbXdv?oc=5"
+   "titulo": "Governo Federal não registra novas ocorrências de óleo no litoral do Nordeste nas últimas 24 horas - www.gov.br",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNUTFFXzZZN2RybDVKWGhJZjJpTkNhVFVEMGg4UVluSDVEM2FfeWJNcWFWVFUwdXM5dnNhVVRjV3ZpSXF5OFJSMkJWcTZJbURBRUlDbVNJVkZkNDNVUTFLSUJnSnAwVmI0bXZuckNWc2FBV0RVazFlNjJhc0VhZUlKeUZRWUxLcFUtTHZ3RFJEaURKbWIwajhQV0J4anBfQkw1TmxwVk5HZWdSSzVBRG45ZDV4SmZ4UXdDZ1cwSXhBNHpGSFBFemZYRk11WjBjR2VjZXc?oc=5"
   },
   {
    "titulo": "Prefeitura lança programa Refloresta com 11 ações de combate ao calor extremo e ampliação da arborização em Fortaleza - Prefeitura de Fortaleza",
    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNUXdkRzdnZEgzdHU3MzlYRWJwUVdNZFhvYS01YWJwREJCWHNFelQ0endrazdxZVEzSXRBNEw1aWxpSFY4Um1fbE5wcFRiR0JsZ19feDN3Ry1WUkgzM1VWQmxlRC1RZVd1dXBIU2ZfLWstWi1yZmFYR19PM2NGMXc3MHotS19aYzZCMXdoVTRwYlN0YUxhOVloUnJpSkkwa1Nkbk5vRGlha2FaSjZ2VncwdVhxejkySkw5cGdicEpHQmxFRXZHd0lIRV9zcUF5RzVRUEVUd1d3aC03SHBLeEdUY1BTTmV4cGplZkJQdVZEVQ?oc=5"
+  },
+  {
+   "titulo": "10 fatos climáticos do ano em que os 2ºC bateram na porta - Observatório do Clima",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMHdLQ295VFVvYWtZVTJGckU2RGotNmZBWENqeUhyQWgtQ1hfZTRWclhVWHhmNWU2WmJGU2Z2YzdwLUVfb0dyX09SVDdSUlJHNzBOQllzYVJPeE1sMkpnUVhZNFpQNHNWejcyQTdBMFU5Yjl6TUd0NHZGcVFQRlY0c2hn?oc=5"
   }
  ],
  "sustentabilidade": [
   {
-   "titulo": "Aluno de Itapetininga arrecadam 18,3 toneladas de recicláveis, o equivalente ao peso de 18 carros, em gincana ambiental: 'Sustentabilidade na prática' - G1",
-   "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxOZk1YbEhtRlBCc3RxYWs0bFpwbmdNb09fQldGTFNudUg5MnMtY2pTMDNEb0ctVVNjeHlpVlBmTVp2blpBZnU3c1dZVUNEZV9WaHF0QjYteHE4aUlkUTBzc2ZRWlFEc3YwdkxHa3VpQXhCcllWOW1NS1p6R013R3hmRVpYZjBGaXNRZkVGczJBMTd0cm5lemVoV1lzeFhKem5TOE9JWHZuazkwbFpLbXJBRVBJb0p2VjNOOTlQTTRKODNQaGRIQ2k5RHNleWhVVzl4eFJLNk9nTUhXMHpsZFBWWDhuNGZLNmRUaFFjT09sdi1PTkI2eG85VGtGSkZWSnJsQWJmTzg0UXJRLWpNSzE3NEhIVDhrT3R5dk9lWGRsUU1CMzBLNjUtYUZSUmdKd2puekduMU5DWlfSAccCQVVfeXFMUF9LaU9NRjBSYXNDMnFRVk1qNEoxWEx2LTZpY0JaQlk3Sjk0djhuZndxcnRzNGVqOWJHVmJad1VIMXZHVjloUXdjbVBneFBselNBNXpkVFRaZDgxel9vVzNFcnFXTGJGVnROT3JtVXU5Q3p1UDhFeDlsVTB1NXlDWmNBYXVVTGhiSkZpc21UOFdOM2tmX0l4Z2hvTXp5ZFd6Xzd6X0lSVXp4NU9GUHE3UmgwOEE5NzlaTGcxUVU2WkRqcXhUUUhsRmMycGpuYmNYQjBtYWd6MXVwUXI3aE05RDUxVGZGSXhqU2xXdjFUa1NXTnEtV0JGQmhfVEExLU1aankxazE5YnE4aURRcmllUHRLZF9ONk0zLUNEd0hMV0VHT05vWFMwNHRkdjZ1bTZtOW1uZmJTaWVhVGVYeXotTXV5OWgzbWc4?oc=5"
+   "titulo": "Primeira Secretaria de Meio Ambiente do Brasil completa 50 anos - Prefeitura de Porto Alegre",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPamh4ZGUtcFBuUUtyd2J4dU1VOENIbjI0UG8zOVhFRTdqMEg2Z1Bja0hhZ0ZXdkFRLTJNZWg0SlRQb2JzVTNsU2ZrMW9xdkJtblQ5c2dkalBZSVhPdThaNGdjc3R1WEoyZHZ4Q1NUU1ItU0tYY0RERmduclM2VURvVVpvQzZiR0Rfb2MxVE1RdldLRmZBQ0pfN1E3TXJpMGZjU0htY1gyTUU?oc=5"
   },
   {
-   "titulo": "Agência de Comunicação - RX integra sustentabilidade ao planejamento de suas feiras - Estadão Blue Studio",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNb1c2d21BdFVCS0VNeW9wcjE1Q2ZyT0ZydXhQVFl2M2VQUzdpMkJoM1d6ZGNXMTY3d2ZXeGtjczdYTWU5dWJWbk1mTVc1c0E0QVc1SmYtOXp2NF94alAwUjZ1VnVyWjZWTnF0SnNuOE1ZdzJYQmZYeURIam41WlZYOUNlOGJCbTlZajBlc3FBUVhGcVlKUVZaV0RCY01GTUE0OUhiVU5CYzYzTDhYMHFhU3dvelc4d2tUd1pZTjQyUHdpRkdwaHI4?oc=5"
+   "titulo": "Martins Machado destaca ações em saúde, sustentabilidade e mobilidade urbana em balanço do mandato - Câmara Legislativa do Distrito Federal - CLDF",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbnFjeFRfNWVGdnhGM2d1RndvMVl5YlU4Y2lERTBMdnhwWWNYN25ZazlscmtocVdldzNqV0Jrc2FTb29mVWRsQlprdWU5amJ4N25XQmJaNkhneHJYVE1kU3FZNkZrMzN2U3dWRmtzWGpFMkxGTFh0NHNsOVFleHFVZXFVUEpjN1BhTVpOM3J5a0lFWldDbmI4MFlKS0VTUXFSTWdWTmQ3VTlab2tjZXNFYWJ4cnFNcTNoU1F1QWE0Vzd4QQ?oc=5"
   },
   {
-   "titulo": "Com seleção por sorteio, IFES abre vagas gratuitas de especialização EaD em Agroecologia e Sustentabilidade - PEBSP",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQ2VHQ2ZGN0RHX1lLc3V2ZldoakVpNVBjXzdFZnpZeUU2T0FaTm9mRGdwa3lGY1RyZXBvQUJsMVdwYkhFR19kdzk4UVpLbExiR1d4ZHBzS3JxRE15RHBFaTJCQWZJeVhtdDZsVnB4OW5UZm1uYzU5dXBMbFR6a3pUenJfbjlkVTZQcGVJbFFqRnl2VEN0cFc5MFZPOE5WbndxUE1yZjllZ003TUVqUWJ6U1VaZUdVaXR6YVVTM0JMbEhSSk9CSFd3Y3doN3ZJZw?oc=5"
+   "titulo": "Sebrae lança Relatório de Sustentabilidade para PMEs - Exame",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPR3RnQ2xnenplUXB0SnY2NUFTN3lueTVWRkUyUDFZblZsSjF3Z0tZVWh5MzVSb0ppcEJpRm11bWZqWWJkdy02MnhiTGpZUHdqY3I5RUVEOFU2cnVXclZoQ0wxVlRZUHdCdnUtOUI5SDJBbUhuRUxqSEJhb2NUVVlYWXMzWThqWHc?oc=5"
   },
   {
-   "titulo": "Casa dos Saberes transforma cultura e sustentabilidade em experiências comunitárias - Jornal A Voz da Serra",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRWx4TnBOVXY3OU5xTVMwUUN6SzRaZURnYjdGRy1nWU82TkRHclJPUnJHY3RpUXdidVdIeWlMbVBBLU8tdXlGUXNYLXAwNnIwbWRTVmVoSDBTbHBzSlBkT2hmc0R1UGdnN2dScHJTbnRXSTU1MlYwcXh2VnNkQkRPbEVGelhkZmpCQWR5MmtMVnJHaHR3UXJaYl9HUGVmVUJvZ0RkWVdEVmlnYUZ6eFRtNDJtSm9jbDVjYzRz?oc=5"
+   "titulo": "TJPI reconhece contribuições de unidades e colaboradores para a sustentabilidade - TJPI",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUWVuVHNja0VuZTVYdDZ5R0xyaGZ6a1pfUHFCZUNVdm40cXQxVGNCWWlYd1NKUlltdVVmWEEwbE5mTmFUMk5Ud2pCelh0UlNFcm5CRDZxTnFSRGpBN2gtaGo5YnpwRlRvVGZFbzhMdDVXY2xpSGlRRUg1Vlp1QlRnbHBPeWR6X1EtdVhERXdJc09XTHdxWXBzTHc1RUd5T3N6ZE1vV2MwdUxqcEN2MVVUclZ3Rzg5ejhZbjNTUGhneGlxQ1U?oc=5"
   },
   {
-   "titulo": "Da zona rural à produção científica: estudantes de Branquinha lançam livro sobre saberes e sustentabilidade - Cadaminuto",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNd0dwODFFYkdtQnRhRGRXU0VnbDdjUThWRXhvN2FPYWIxSWFuekZ6NllwUHE3dk92TktEbXNJV09oRWpwdnI4b3lqWlUzOHU5T1VKdG8tVGdYanVBR2NmM2x5S1VsekxkTXIxMi1mMUZYWlZYNXc1a2duZDJZWmFIMlBhaW9OTk4xS2FpQXlZcUhmRVRXejh2bk9DRnJ5U0FzczhuOVVuRVN6SFk3cnpDalZuclNlOE1VMXFod0MxVDdOWjIxdVZWdkFxQnZVZ2lBaTBDV3FuTE1fOXQ4LTg1VVBzcFJVX2lXN3RF?oc=5"
+   "titulo": "Plataforma reúne mais de 800 projetos de bioeconomia e de sustentabilidade do Amazonas - UFAM",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNeUZaTDFwc2wwMzAyYXMtZkNKUWlGb3pwaVFiZFFKWUxhbGl0TzQwU2pkT0pNMVljcUdvYV9ENnE3M2VVTHo5alhhRUZVTVdoSm5lRjUxWEtlVUwxeDhRT1R2Z0o2WlVoU3prUVVfc1NzcXZNVkg5RHY0R0J1dmVDTmlSNGZCUFZYb0hycU00V2hLblJaZ1ZBU3FqMEFvRy1ndXhuZUxtbk5Gb0thbVZ1b0RHVW03aXNzbGlhNkJDM29LMU0?oc=5"
   }
  ],
  "gestão ambiental": [
@@ -167,18 +167,18 @@
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZ1ctS3duRzhUbXFELUlzUlRCQjN2dXVFVHExS05GVjJEeWVJYXZWZDUwWHFoY1VoMGxLTzR4aDhrTEtGajhJWl9fSXIxZjJBVkY3QWktd2szaVpjcVBrcXB1akV4RWZDYi1jZ05kYm9hNFU4Wkp4X3BXeURua2lPRVpVdnUtOWx4NTJwR2JTMWpNdjB2RldBS3pSMGU3eHV5T3pZQ1RkdGI0TGEtMkxWTVJJSjhNQzN6RE1OOQ?oc=5"
   },
   {
-   "titulo": "O amadurecimento da gestão ambiental compartilhada em São Paulo: a descentralização frente aos desafios das mudanças climáticas - www.oabsp.org.br",
-   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQbWJfbU14ZXF6WGRybEE2Tm9wQUJZdlRLZjJ3SHB5NEhjRjdETG1zbUcyb1MyaWgtQkdrTWFzUGpFMTZOcm14UVVfWm13aDltYV84d3dyeWJOSlZmeWd4em93VmZEUzlkdjAtV05LUncyRExiVUFHQTBnbmdmVGQwQm50Y2JzR1REYWYtMi1hOU40eTQ4ZzdzblNDNFVZaXM0OXNnU3paRm5PSFBkdkF5Y0M3anc1YVJ3UWVXWjV2amlEVFozRzJKV0FyckxUU3hUc3FOaHUyMmVWQ09GSmpwRUZDRUlFQmJ6eUZxTHhkNG1DZkNQZ0NOYU5pWTBTaUdtTWt0eEc5OVo4TnVKY1YxUQ?oc=5"
+   "titulo": "CONTEÚDO DE MARCA: São José dos Campos conquista reconhecimento estadual por excelência em gestão ambiental - CBN São José dos Campos e Vale",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPb2gzaHhXRkpZSHVJX2liSjBsbnZjQXdHb25rcTAzMUMzTGtFTlFOaDVDM3BxR0Z5cmt1T0tPeXpvSXpPZ2VDTWU4ZF9iTnp1M1ZqM1drRkRobHV5TUk3S242NWtJTHl5UlFCdkRFS0VnSGdPa2p4WmE4dlR4TWlPdnRjLWt4bVB2ODk1SVp5eWltUERUUUdaZ1lPN1ZvaHRYb2JtUzlUWVpuMFlIQ0lLYk5zcVNuRGc5R1IxMTRNUDNmQ2Y3M1hhRkRrOFhMYjQ?oc=5"
   },
   {
-   "titulo": "Prefeitura destaca avanços da política ambiental e homenageia servidores da Sema - Prefeitura de Aracaju",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNd19RektVTWtPc003WmoySlU1UENKWk95YnBrdUJCOHZjSG9qWlFLMEp2NDloZDlNZENLRDU4aFJxdWdFeTdqTnk0X3dxVEVsb0xXOFR0TVRHR3AtNWd1TjR3UWhFQmszSjdxOFhCMlRzU2ttU1phMGMyaFptemFqaWJvc09rQUFYSzg1THNpMmlsWThKd2ZCOFBkSC11UVRrMHFvQ3ZfLUkxMWRpWUhtSDQyTnp5MlhnYjdZdFZ2cVRLX1k1?oc=5"
+   "titulo": "O amadurecimento da gestão ambiental compartilhada em São Paulo: a descentralização frente aos desafios das mudanças climáticas - www.oabsp.org.br",
+   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQbWJfbU14ZXF6WGRybEE2Tm9wQUJZdlRLZjJ3SHB5NEhjRjdETG1zbUcyb1MyaWgtQkdrTWFzUGpFMTZOcm14UVVfWm13aDltYV84d3dyeWJOSlZmeWd4em93VmZEUzlkdjAtV05LUncyRExiVUFHQTBnbmdmVGQwQm50Y2JzR1REYWYtMi1hOU40eTQ4ZzdzblNDNFVZaXM0OXNnU3paRm5PSFBkdkF5Y0M3anc1YVJ3UWVXWjV2amlEVFozRzJKV0FyckxUU3hUc3FOaHUyMmVWQ09GSmpwRUZDRUlFQmJ6eUZxTHhkNG1DZkNQZ0NOYU5pWTBTaUdtTWt0eEc5OVo4TnVKY1YxUQ?oc=5"
   }
  ],
  "reciclagem": [
   {
-   "titulo": "Edital oferece R$ 50 milhões para tecnologia de catadores - UOL Economia",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNmx2aEIyekdrZ05Pd1o5VE03RnpESmxGcVc4VmpjbkdyLWh5M3hTekw2aTF0Zks2UnlSbm1pMjBob2VHNFNhQk9JbW1ObHVYY2w3UGVBc0tWTUp0ZGZQVDBKWkx5RUJVX3h0VldFOUdCSmZHdFlkVU5aa0F4M2NJai1FRGpMc0g1djBoTVkxSWFCRlJjdERTa2NZZGhfU0M0c0R3eUdzTVFaeTVEOGRmQU5uaVNwWm8x?oc=5"
+   "titulo": "Lei cria Semana de Conscientização sobre Resíduos Eletroeletrônicos - Poder360",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNa0dIVlVSdi1Gbk5SZENiRkItek42RnRyazdWaEV3WVpTRi10MnRvWU0tdWNNUFhFaEl1aXByb3M1Q0hOZlI2anRhbnFFWkpOZDBBX0pWWEhJV1EtdkZ0RUUwZ2FtY1BjWndKWGh1UkkyV0NaMXljZDI2ZWM1NXpMUWlBeEMtSE5iZW5GWEVSb2lZdDQ2bTFlemZSQ1hVRHBEM3hDOWw4QThlRnlHWE1vdFR3?oc=5"
   },
   {
    "titulo": "Incêndio atinge indústria de reciclagem em João Pessoa - G1",
@@ -189,22 +189,26 @@
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOGZfcFJGTFRzblh2a3Z3Q2o1SEowU05nODNHaVliTkNwcmRXZnFBM1hUTkU5TnA5SU5md0JHUWVubUd2UU1ydUZyTGQ2UnlvMVBHMkNMcnotZ0s1czdTUEtDWWExMk1ZeTZocDdUNjRabXZ5aGtGcVRXUk5yVjVnYi13ajdhREhKTFpoM19IWTBuR2hMTFFucTNSc0JjQmRZN0swOTFON1ZpYk1lLW5nOWtpUWJDMDRDSVUzYkpUWQ?oc=5"
   },
   {
-   "titulo": "Lula sanciona lei que reduz tributação sobre a reciclagem e beneficia catadores - VEJA",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPV0hzR2poUENUd2kzZ2JBd1EtOFh4UjRPYm1BbWJrWUlDdVZ3RmJIR2xHdWtydGFRb1F0eXdVQnV1TDJCanItWkRiVWJERXlXYjhzc0FyZXlZZ0hETEZMMUdycWJWaEhMdHllQjNCdEFSTTFJVG0xNHdrcThCRkNzSkxhb2xnUTFrMEZMMEE4NVlOaElQdXg1OS1TZjBWdUV5UC1sNl9FdTUxaksxakZObFB3QUdBZw?oc=5"
+   "titulo": "Edital oferece R$ 50 milhões para tecnologia de catadores - UOL Economia",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNmx2aEIyekdrZ05Pd1o5VE03RnpESmxGcVc4VmpjbkdyLWh5M3hTekw2aTF0Zks2UnlSbm1pMjBob2VHNFNhQk9JbW1ObHVYY2w3UGVBc0tWTUp0ZGZQVDBKWkx5RUJVX3h0VldFOUdCSmZHdFlkVU5aa0F4M2NJai1FRGpMc0g1djBoTVkxSWFCRlJjdERTa2NZZGhfU0M0c0R3eUdzTVFaeTVEOGRmQU5uaVNwWm8x?oc=5"
   },
   {
-   "titulo": "In Brazil, two-thirds of the plastic waste collected is not recycled - Agência Brasil",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRGdGVkNCRFFhMXpDMjZPaU1IZW9hVk1FWnRLYTlHUVJqb3IwNDhzTk9WdzZLZF80aXBJN2RjOUZjdktmN2F2SlFkZnlpd054RVEtWVllNmE1eXVST19ETXBzcmo2QkJIOWJPYlVlLUJxckticWV6MVR3ODFhazZQTzFfUzFzTVgyU0dybVkzRnJaZXhMUzVlTEd1aGZDSEw2NGlIaFZHb25Cc24wWS16V2YzWTZ4eXJNRklnag?oc=5"
+   "titulo": "Finep lança edital de R$ 50 milhões para reciclagem - Amazonas1",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZllncG9lS3dlbnZ3UlpudEQ1Qndaemx3clVEZ0FMX3pkcHRlQXh6TGw5UWUteTZmbFZRMks1alNoWUk1V082cC1HNlVzQW55UWhDRWxUdWc1TGtTSjdMTjBIT205bk1yVDYwdmw2YWYxMmI4bHVYdFdwNXNaZGtYSm13?oc=5"
   }
  ],
  "astronomia": [
   {
-   "titulo": "Pesquisa da Unesp que busca otimizar viagens espaciais é destaque em prêmio nacional de astronomia - Jornal da Unesp",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNLW0yVFpIVlNTVGp1QVhDSVBwTVF2SDBSX0lQSC00ckNQZE5xM290d1M5ODNsYUNqdlhYR0Rtc1VKbjZtVWFjNENyTm5MTXNTSW5XV2VoVkRHZWZId041WkNWSXNPb054aFo0TTdsX0t2U0puTFpLcHVyUkItenIyRkJFZTZnUTR1THJWa3BaX2U3eWIyOXdnb3pQdDlHOGQyeUtVV3pmVzBqWTJBTGpvNkkxQlZQYVdrUzhwWi12TjVmelZROEhCSmk5WEtnX0E?oc=5"
+   "titulo": "Secretário Paulo Brant abre exposição sobre Astronomia - Agência Minas",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOb0FnV0lyNUM3WkpyS0pQdnhpZ2VFQ2Y1Tm9hc2NjbDlNc0FtU0ktOVprQ1JuVVBQaVlQRTBEU1NSS2NPMWZMRlN0a3Vhd3pmX041RjR1NUJ2Y0lGUEw1OWx0MVJlSGtPUnh1R2hXbjlZbzRaZ283ZlFibl9rVDB1emhCZHIxSm9TNDF4elF6Y2dBZ0tIQ2JlSEI5cTNyQy1nY1NGdURB?oc=5"
   },
   {
-   "titulo": "Dia Nacional da Astronomia: ciência presente no nosso dia a dia — Ministério da Ciência, Tecnologia e Inovação - www.gov.br",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQN0tMRXh3alMycXdUcHJGQ3BFY0N3akxrZlItQTJQckJLZlBrMjBrOEx4LUdDbTVhMEItRnJWdndtX09EWndyQ1FNX3ZsY2MzYWVtbENhWkdhNVJxbVVKeHZFQWlGY3lHb2c0MHVha0FETjVjczFST2ZPcnl0UkxHVmVkbS12MGN6a2NmYmlnTERmTHhpaTRLODdRaWpaNVdpZHZleVlqem5yT0pSdFM0ZURtRU91Qmt4ZFcwTzMxblUxZFJV?oc=5"
+   "titulo": "Ciência no Rádio revela os bastidores da preparação dos estudantes brasileiros para as olimpíadas de astronomia - www.gov.br",
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNOXJjeXR6clRoTWJWVjFUU2IwZVdrMnlnQzNrV3VTaFpGcm1iOGRuTmZjTE0ySDRaZ2RmTjVJOEZVaF9ZZGxZeDI2VzJra2M1Q1Q1QW9XUFRZcVN2ODJzTC1xTHRXWVZPTzRLTkdaM3RPTXVVWHc4LW53Qmp0TXNDX2VHQkZ4SjloYzltc2c2V3ZxX29CcUsxdVhNTEVDLVdyTTJibzNsX2c0QnM3S0pNNk05czRzUmFObkdZbEQtMHlvSi1yOWpBd29vTlBjRjNoa3hRTFF0UzFXZXB3VjdvNFVYTXNQZXh1S3VpYXRjQ19GU3RWT3JscjhrYw?oc=5"
+  },
+  {
+   "titulo": "Pesquisa da Unesp que busca otimizar viagens espaciais é destaque em prêmio nacional de astronomia - Jornal da Unesp",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNLW0yVFpIVlNTVGp1QVhDSVBwTVF2SDBSX0lQSC00ckNQZE5xM290d1M5ODNsYUNqdlhYR0Rtc1VKbjZtVWFjNENyTm5MTXNTSW5XV2VoVkRHZWZId041WkNWSXNPb054aFo0TTdsX0t2U0puTFpLcHVyUkItenIyRkJFZTZnUTR1THJWa3BaX2U3eWIyOXdnb3pQdDlHOGQyeUtVV3pmVzBqWTJBTGpvNkkxQlZQYVdrUzhwWi12TjVmelZROEhCSmk5WEtnX0E?oc=5"
   },
   {
    "titulo": "Projeto da UFPA leva astronomia às orlas e praças de Salinópolis - UFPA – Universidade Federal do Pará",
@@ -213,10 +217,6 @@
   {
    "titulo": "A estrela de Belém: entre a astronomia e a revelação - Notícias Adventistas",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZFdGWDhfRHBWcDFxcEswa2l1RWx4UlJWLXlydXprNHgtdlpnc1RreW5wWFJNa0Jjc2xCSVdrLUlZbHlCT1lDYjh1bVBqWWo3NFVqOUhKYnBQX25JUFA1Q1RLWDRLaWFyZzctTzQ0UG1ZNl9GeF9CQlM0TXRoeVFkZ2tkWm9LR2kySkNwX0ZrRk12dw?oc=5"
-  },
-  {
-   "titulo": "SCFV Jovem Cidadão encerra oficina de astronomia em parceria com IFSC Campus Xanxerê - prefeitura de xanxerê",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTzV1aHBUdUJuUlctemk5Ym1weGo5MjcyMDJDc3c3VFlpRThxcFd3bEQ2Rk1mdjNHV2FPbWtJcTVBRHExS0pfQnBEV1Ezcm1jTmJFMUI0NGlIZjdnODRCMVlIbTY1TllqdDA2Qk81M25IWFZnQ0FzWFh6X01SNHhmZVNERFh0bTBtUGlEd05ZWHV3SlMtWVBMOEZfTHJINUJBcFRGTkRCR012RloyOEI5Vw?oc=5"
   }
  ],
  "ciência": [
@@ -225,8 +225,8 @@
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMlJEN2RJX25PMXhLUzZKNDBkcXdCZ1M0OVljWC1nMExhWUdmZXU2ZmxIcWlRajNQVzBJRllKeFZpZG1uTk9yTXBBa1Vja0hNcXo4OW1UQkY5MUNNcE1FS3pNZFNTR2UxWE82ZldMNXJlcWx3TmdLVTBYbFJJQ0NzZ3h6SFI2cG56NFU0YUJRQ0o3cVNFUzZmeDVmU1hNbXdGYzR2ZndwbDM0ajlrMXc?oc=5"
   },
   {
-   "titulo": "Cinco momentos mostram como missão à Lua fez ciência à moda antiga - Folha de S.Paulo",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSVNqRVFxbHRCaVNkT0Y4bWM3eUN4Y3MxS3k2cXEyMDhOeGxBZjEwc3d5dFhVRXMydmNhQ2R5ZEJCQ25Wa0RZSVFPcktOWXpUSFlFREhXeHdEaThtMm84WTl3aTd0b2dmRTRYUmhKSnZtdi05UlVmTnRXcDA0M2VYRWxYNGtWQURIZi1pR2E5cXJRN2FoWERtalpHZ0g2Zks1M0RxRFRzVmNnRHQ4dXNEXzNIVkFxbkU1TGc?oc=5"
+   "titulo": "Ciência precisa conversar de forma simples com todos, diz ganhadora do Nobel - Folha de S.Paulo",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdFdUX3lweDgzalFlbmdINHJ0UVh4ZzVTTzlyaXdGMDNiOVZvdjVlZnVZS1BRemF0RUUtTDhrbUhlSGttSzlKQ2o0T01PajRnaUI5Qk90bTM4X1lEbXhHb2N0b1NhaWo1VV96eE53X3R6ZWJGRkJ4bGNibDFTWFJpNGxjR3RyeWo3Y2ZUNUNlZWlxNXMwMW1nUVNxMXNDN1ZXbE45XzhBdUVzY2F1bTU1SmYxQmpVMVN6MWN3LVYxelhHcTA3b1E?oc=5"
   },
   {
    "titulo": "Aos 60 anos, estudante aplica a ciência para proteger a própria mente - Assine Abril",
@@ -247,23 +247,27 @@
    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPempiSkU0RzE1UDA5R2xfaWlvMkEtYjd3NllvLWJKZ2RZX09tUUgyVm9rd3hDTW1RdkdfVG9IWEF1Y0llUW94djMzM2p5Y0R6RUFueWFiTGJmcFR3RTdkS1RKamhDbVNTWlNTdHg4d1ZlOWZZYWpBdENPVVgwSlNHZnlkeS1kSU1Jb3Z0MDk3b2NMdGNrOEdFWjdwOFhERGpYaUxIaXQxaTF1NFVFMzNOVnR3V0JTZXVreVRMUW9OSm1Ld2pwekdmWg?oc=5"
   },
   {
-   "titulo": "Linguagem, Filosofia e Tecnologia - H2FOZ",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB5UUxwNEdnM3A4UmJtcVZXYWdQOXNiQXB4ZTZjdTRjTzNJeW5yd3NSRVJDUDBhajU1dDU0bno5aUFsbzJaZVJ4R3pCRkF5MXRfUzNidzFSZ296NV9TN200TGcwaUJMQ185aENaZ012Qy1BcDJNbWJxN2VnQzFCQms?oc=5"
+   "titulo": "Frase do dia da Filosofia: 'Você pode ter tudo o que desejou e continuar infeliz porque nunca aprendeu a desejar menos' - reflexão inspirada em Epicuro - Jornal Correio",
+   "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPLWh2TWhkWmR1Z1pOVnVQcHNQeE9Pdk05NU51NzFEWHhaU3JVNWMxbTQ2TVhpaVJ1eWtBM1RKY05LMG9VbjlJLWNzTmlJQ25GaDhvcTFxUmNTaXRZVkI3SHh4eDF2c25pVHg4UE1UTXlxTnYxN0piWFlDMXpQblFZdlUxRHpLSUhrQjRhb0ZQQlZHS1BZQk5OZjQxdEJCcHNMeEpIYVBRempkNEg0dE1kUXU4cU03S1FfbWpsWWtVRURXMFpMRjA2bWx0WXRzSG4wZTQ0TE45UEZmd05URDNoQzdWRm45U1p4Ul9KbDh2Skl5V0RaNjEyZXYyYTREZUt1UDI4eWI1dFNueVlIUFpYUDNFYVlMZVoxblhNellkQXg?oc=5"
   },
   {
    "titulo": "Projeto do PPG em Filosofia da UFSM é aprovado em edital do CNPq para cooperação latino-americana e caribenha - UFSM",
    "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOUUw3V1dqM24zcWs3RHU0eEdsY0ltNlZ3eFdCLWpZekpXVUxvcVA3Rzhud3pIdWNaR0VmYk5LT3J5aWs1dmQ2aEtmWjBFLXlwVlZ5LUM1V0dudWlfeGhZLS00a0JvOVE4WVIxSEJGMkdhbHFZVlJMZWJLdWxvbndYVjI2dlZkUG5YNXZQbkRNb2N0S3dSTy1fTmhSOGs2RnY2bFJLRmx0LWVFcHRJd2VTc29pMWpoWkN3R2ROdzdJQ01MbnQ2dFRQb0dsdFVNVFhYVmJidlE1ekFxbkFyTlMzMlpWTHUxNk5nVkx1MzhoME9qNGc5enRmVTFUeEFOd9IBgwJBVV95cUxObFVVUVU3ZEZ5MkdpbDRBRkZyTFZ1WGpOcmFseTJhOXBGYi1sWTJfaHJuV0I1aGxKT1ZlbWNCWVpVVTl5czdsTVd0SzNMeUQtV1B0RjY3UHc3eFBhWUNJRDMxMWJYRVhNYzlSdWZaNnNGci1mbXJSVF9IM1dqb3g1dlV0ZGZyMEdmaUJtTWtpN0ZvWGFvTEtkTnJ6SUhfZXRuc19udjJCd281bWJiSnBZLVkzeEphdV9Wc2ZuUldyNWR1dDdXcG9yNlkxX1I1NUIySC16Mi1ZYll2endDMnVHZFl0TVJDZzBTclhHMjAtWTNSanJXTFJQamlSMXZuLTFWTi04?oc=5"
   },
   {
-   "titulo": "Muito além de \"estudos e práticas\": o que volta ao currículo quando filosofia e sociologia ganham nova carga horária - PORVIR",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5wSTZ4ODhsZU10WVpIOGp5VEJhdmpURGtQaHhVaXA1dF82eFV2U28wODNqVnZiaHdHYUlCUTZaRVl5VkRXeXphM2tGd0tzdy1VR1dNVmpDSlZKNWlBYXRMQTQ5c202QWVWOHV1UFVNcGswQQ?oc=5"
-  },
-  {
    "titulo": "A filosofia vai engolir a IA - Baguete",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1vVzVFRUtOUEozamg3RXItS01rSHk5UUdoc2QwUE56M1hpcFA0MTV6MDdVVWcwVmVOM0gyZjFaQWdWb25pa3hHZWNtZVVfUDZhOWhuT0FHSExRbmo4QTZxbWpoVlNrWnZNdXlkUjlVcWNrZw?oc=5"
+  },
+  {
+   "titulo": "Linguagem, Filosofia e Tecnologia - H2FOZ",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB5UUxwNEdnM3A4UmJtcVZXYWdQOXNiQXB4ZTZjdTRjTzNJeW5yd3NSRVJDUDBhajU1dDU0bno5aUFsbzJaZVJ4R3pCRkF5MXRfUzNidzFSZ296NV9TN200TGcwaUJMQ185aENaZ012Qy1BcDJNbWJxN2VnQzFCQms?oc=5"
   }
  ],
  "música": [
+  {
+   "titulo": "Com “orquestra de papel”, projeto de musicalização transforma rotina de 3 mil alunos em SP - VEJA SÃO PAULO",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRUFBZktJUWo1aVVuVUpIY3J1WjZ0MVhYQmdzY1Bad3EyREZqM2w2a2dEM0QtTnphSjBxZ20zcEpaRHhreHN5LUZPQVpvUDVtc1JrNUU1RHZjMnZtOE9LVnBaWGtKalBGWERxb1pIS0NhUXVVaXE5eGhqNFMwZ2hZbHI0c1RGb1dUcGZzanNMZVJ1bW1xR3hVMUdtaElmS0pSdWtJUW05TWZLRExrMGlFRXpwa044VDhqSExBQUJ5ckgzZWoxR3RieGNR?oc=5"
+  },
   {
    "titulo": "Música de religião de matriz africana escolhida por aluno é interrompida durante formatura em igreja no RS; veja VÍDEO do momento - G1",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSldBNndpNjVVOVRLWk8wSFBUakZyMWUtSVNrcXBHWGVmTXA3NzZKVHpMcnhQUzR1X1l5ZF90UEtZNVFzakNHbHRsWnR3eWtVRmdoYi1ERkpwNmlRWTNCVWVvTmtjNTBMQ09WMS1sUVBHRUlzVkxUZUFHb01IU0l4SFJwZlBmekp0ZHBUZnZNTFVBdHRSTnJmZFJ5bkxtcjFjcHJ1b2JFTDltdzE1RExRQ19JVTR6ZzDSAcYBQVVfeXFMTUV3dmd5NlhFRGFOaXMwMzU1a2Mxd0NUN3pZa3lVRGMyNWU3NFEwZ3ZSTnhzQVk4Q3hPQ1h4clZVbXVsNG9PZm0wTXVQTWpBUWdNNXMyY19vcmk2VVV2UVNlTFBwUGpIMF81V0Y1cXJKZ2NvS1pxZElZM2RUYTBCbC15ZC1Jbkw4YXBhU2FQWlRHbkc5dGI0UkJUd0NETzJrYnlKU2c1SzVjdURzSW05WVB6T0t1eUJFdjFZX3k3STZ5MXQ4TjhR?oc=5"
@@ -279,16 +283,12 @@
   {
    "titulo": "Astor Piazzolla revoluciona o tango ao unir música portenha ao jazz e à música erudita - Senado Federal",
    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQMkRQWjNMSVpQNkk5dTQyaGlUSFRkaU5hckFPTmFVOFdKYms0MkNVT3pyaWx5Sl9jdDY4WnFYVkdGU0t1UDlvWkItOTBwTGJEYlczRFVpajJPdEk4SmVlWDdCRVRSUGxoU3NXemloZzJMb2dLRVRqNlRGMTk2ZzZ5SW9nc2ZtT3N2aUJURDN4d0FsRDRObUxKRDRJRmMzeEFYcjBTQ201WDd6TnhhYXh2dXNVQkVfNVN5Wi0wTHo1OW9kY0JDTXpVSTB3clRSOUpVSVBWeVRjbU9sYm8xd21SdUQ0aElNbDdVQnc?oc=5"
-  },
-  {
-   "titulo": "Fora do óbvio: as músicas de 2026 preferidas dos críticos do NYT para ouvir agora - Estadão",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdFQteVJWREJRaWlWU2tWWDZLR0p6NEdwUU5VRlJWenRrRGd5ekFJd2hDbE1nRmZMb0J0MC03a1NfWlNzUEIwallXbGEzSzlHMVRMeFZKbGN4NzFPSGpzQVBrRlUzNUZkYTlYR21pekQxSktUeDdSRkx2S1U4WTJXbmZ6X09sOGI2MUpOY0FSYTBMZTFwZkhvRlg0UGpnQ0xZc1R4MWc1VmstUHJTMnd3cW81aXV2RXd2VGRnVE94eE_SAcYBQVVfeXFMT0tKY0J5LXpBY1dfZ05zM0xQZDRqTXpNYjlUSkdadjFvSzZRWVNReC0xWlNlaFB4akplYWRxOEx1RzhsdjNGN1FJMzlGUWpuNVhHMEZSY3JhYkVDTWpaQTNUdmd6REw0LTNsTmFhRXpVMFVTUnVmS1ROazFFc3ZMaGFEZlh6Y3ZsR0NsUUVudE0yZ09JcFd2cjF6Qy1QN1ctZ1dmZFd1TzN5RjRpMVlJM0czLTc3WXFFOEJBWmVoV3Y0bU8xVGp3?oc=5"
   }
  ],
  "heavy metal": [
   {
-   "titulo": "Setlist do Slayer em São Paulo: veja as músicas do show no Nubank Parque - Estadão",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdXNITm94eWZ6NzE0djdXV2Zoc2pxOEZ0R0VTSXFFY0ttRHV0TGw2elRFSC1VclU2Y0JTb0VfUGI4VzVVZVFZSEJTaXdFZ3NiSzd3TVFLU2NUQzBsWVp5U0dFcnZfZ2pYcUNBY1c0SHRrNWloRW9td0lzd3I5MlV2VFI0SklyaDJlbHhoRVFYNnJyeXhRNXd4eHlXMHVBaHdFTmtaTzVzYzJwazVyNlVnZjZSWmXSAboBQVVfeXFMUHBEVGpsRDViWFBhcnJZdjJrRm5HS1lHMmdicjVrOExucHhoeVRWM3RzSS1Qek5CaU51MW9POVZ5YjVvX0RVZmVZVHBXU0VYMERaMWxWc2FrdVUtYU9CQlNxYzBzY2Y5Zk5mNDIweUloVkhJWHJCNzNsX2NxbHUydVRuak5zQnV5bjVuaE5qMjg1amM0X3ZONjdnTXNzb2hyeEl2aTBlcTdHZ0xpX3ZLLVVkYXI3eGh0QVZ3?oc=5"
+   "titulo": "Bullet for My Valentine — RockBase · 89 A Rádio Rock - 89 A Rádio Rock",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB0am1KS01PMFhzQjI4MlF5M25yMkpPVGpXQS1KNTdaUFNueVBDWEZyMVE5T0FKOXFFWEZWOXVtTjZSZmRnaWwzOEF2TWRZbnotbmF0aEFoQ05yYlBVVkpsTXNqbVVDWWdzak5iR2JR?oc=5"
   },
   {
    "titulo": "Vocalistas são os integrantes de bandas de heavy metal que mais morrem, aponta estudo - R7 Entretenimento",
@@ -299,12 +299,12 @@
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE55SzBXRkl2UmFSSndqSmZxVnJ5UUhYSjR3N2R3R2MwRlBza1RtUTJXbEh0ZGVFSTc0Q0R3NVJtdVRpRENtak1KTFozaTRqZWxJZkhrUHo0aTBESkVHYkVubnBnX19laGdCUzhNUEU2RlQ?oc=5"
   },
   {
-   "titulo": "Roazt surpreende com Heavy Metal tradicional vindo do México - Roadie Metal",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPaXY1QVRpTm50cUtNWGxLQ1RqclVyMTA0d0lrWHNhZEllOFVFcmlaTm44eGx4M1BBbGRubXllUEZrem9rWExIOENBMl9KUF9CZ2hrQUNHNy1vWks1OHhJb2xqcUlGdkpXX1RMSVpwaERQQlI4clpkZWRhdEg3NVdyTGduMkM2enJmNGM1QkdhYw?oc=5"
+   "titulo": "Setlist do Slayer em São Paulo: veja as músicas do show no Nubank Parque - Estadão",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdXNITm94eWZ6NzE0djdXV2Zoc2pxOEZ0R0VTSXFFY0ttRHV0TGw2elRFSC1VclU2Y0JTb0VfUGI4VzVVZVFZSEJTaXdFZ3NiSzd3TVFLU2NUQzBsWVp5U0dFcnZfZ2pYcUNBY1c0SHRrNWloRW9td0lzd3I5MlV2VFI0SklyaDJlbHhoRVFYNnJyeXhRNXd4eHlXMHVBaHdFTmtaTzVzYzJwazVyNlVnZjZSWmXSAboBQVVfeXFMUHBEVGpsRDViWFBhcnJZdjJrRm5HS1lHMmdicjVrOExucHhoeVRWM3RzSS1Qek5CaU51MW9POVZ5YjVvX0RVZmVZVHBXU0VYMERaMWxWc2FrdVUtYU9CQlNxYzBzY2Y5Zk5mNDIweUloVkhJWHJCNzNsX2NxbHUydVRuak5zQnV5bjVuaE5qMjg1amM0X3ZONjdnTXNzb2hyeEl2aTBlcTdHZ0xpX3ZLLVVkYXI3eGh0QVZ3?oc=5"
   },
   {
-   "titulo": "Omnium Gatherum anuncia estreia no Brasil com show em São Paulo - 89 A Rádio Rock",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVmQ1VXoxNmljbkNVc1pBVkhNc1RrYmltV1ZBdGxlcHlvNDlfMGlROGczak82bmt0QnRrM2Uxekx1ekVscDZodFBXVkkweGl6LUptRWRfUEdjRFdtTm5SSnppUTJOQ1BrTGZSUGFEUVNHbm5fS1p6NC0wTUJlQ1JOVVBYc3l3TTgy?oc=5"
+   "titulo": "Roazt surpreende com Heavy Metal tradicional vindo do México - Roadie Metal",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPaXY1QVRpTm50cUtNWGxLQ1RqclVyMTA0d0lrWHNhZEllOFVFcmlaTm44eGx4M1BBbGRubXllUEZrem9rWExIOENBMl9KUF9CZ2hrQUNHNy1vWks1OHhJb2xqcUlGdkpXX1RMSVpwaERQQlI4clpkZWRhdEg3NVdyTGduMkM2enJmNGM1QkdhYw?oc=5"
   }
  ],
  "idade antiga": [
@@ -317,16 +317,16 @@
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOa3JZYlhQWEQyT0d2S0tOSnJRekZWYjJ5QjRDa2ZPR2xWUG51OWIwN2tOVGxtQ0FEcnpXYW9SQ0RXcGtQRlZib1hxM0dzc3NiR002SGFKRjhLOXdsMFdjNk5ocWIybzMyMDN6SlNKZmxITGZrN01LZE41Y3p5Ym9sZWdWZWhFV1hnbEgtLTBB?oc=5"
   },
   {
+   "titulo": "Até quando bebês da Grécia Antiga mamavam? Este estudo descobriu - Globo",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQYmtrTGlaWjh2MURqYUpRdGlIQ0RMbzBtQkRSNEdGbnZmOUdnX3VIbjFrV0dwWUlkWWExNVFsdmRzUWxBYkNEMUY1MERsWjFxVWFma2xhZ0ZMRDNjRjFKRnp1ZEZsd3B5VkxJZFRub01VTjNmR1d2VWdRZUM3WUs3YUJibEFPQUVSVExyQWxQbk8tTXdpak91ekt3VHBfWExKRFl0bTVXaDlVOEJnNzI1MEI0bExScGZORHlyLXVyYTJwenFwRFExOFh3Y0c0ZUIxTndlNNIB4wFBVV95cUxQLXh4MlBsNktTZWdlcjhQSHZvMzRNbEJkZlprU25EYUhvZ20wVHAxT0JYMF9md2NQb2ZSVHItLXhfOVJjR1ZFQkhleE9wclhBYk9Id2Q0S0tjVy1jbkkzUER6WG1xXzIzLXFRLWRmaS1XcjFwWmJsdUtKNUhlZ3NiTF94UjR0NW1yYnZ5U0hOQ2xKSE5fVlpIQkhNUjNfZnppdU1LWWZ1RUtFZGJhUWppQlA5NXF3d1ZoQWNjS3V3ZnRkRWtJRkJyal9HRGNsVEhnbzhBUUx5SkhsWExPeGF1bHhIZw?oc=5"
+  },
+  {
    "titulo": "Curso de Nutrição da Unesc é bem conceituado na avaliação pelo MEC - UNESC - Universidade do Extremo Sul Catarinense",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQa08xWUdBOWJFR29WbnVlLTBKNFJWQzVKd2JFcERIY000WGNHT0M3b2swMmxXeFl6QThpUW5NOElacHAtUWxaWkpCcjhENmlxMGEzb1ZLOTNGc3FzY3V2Sk5FelRvM1FLUlRDVWNWcDhWNkFfNVlWZjRFQnc1WlZzUmdIMFhwX1owRjFGcTdIWHpteldvSUV5MlRzdmk3ZHg3c2hvSTNWb2NFdGo5MGQyVUhIQ0pVZFI1TEQ0?oc=5"
   },
   {
    "titulo": "Descubra 7 filmes para ensinar Império Romano nas aulas de história - Portal do Instituto Claro",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOGhEWUM2blZhUGQ4ZU5Rd1BOZWpBaHlKNU1vX1o2aDA2dDNkSWFHLVhtOTdSblZfNTJtTnJpcER0aXdzOW9BSHJnQ1IxZUp5QlkyNHRuMlNKZzhfQmhJZDV0MWlaRHZ4LXFwckxxNnhUbV9DNk82SFNTejdoYk5UaUhwQk4zaGExbktlZlktLXZSRHZ2dmJNWDUzS0g5YzFTckc1RXdlbTFyTUZFbzdVa0YteTJFdw?oc=5"
-  },
-  {
-   "titulo": "A mulher em Atenas Clássica: o julgamento de Neera e a violência de gênero ontem e hoje - Ensinar História",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPemJRekNnWHZJejJkVnR6TWVNcE1jV3MzSTg4dWEyaWRyU1dwSDdTTlNNcFh5Rno4M1JlSUJKODBEc3FtVEFQcDFBZWRPbUJ5b2x2R2Q2a1FzUUJsYkt3Y2wzUTNrQnZ6MDNuZU1hZ3RsVF92RzRaa3UzUEhKZmktdjVEVFdaR2kyNThhWUk0aC1QWjIteWxCMUpaelFCUUtvTzAtTnI4dmtOa05tTUpKYV9B?oc=5"
   }
  ],
  "arqueologia": [
@@ -397,8 +397,12 @@
  ],
  "literatura": [
   {
-   "titulo": "Os livros do ano: confira os destaques da crítica literária e de arte em 2026, do erotismo à 'escrevivência' - O GLOBO",
-   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPYkZSbVNfbF83Um00YXFxV2NxdTZ0dkpUS0FkM19fYU96ejVaeHZ2VWlHV1ZjWk5vZFBoY0tyV3JWcnFGdlA5bFJfYjY2ZzR2UF9kbjJrX2FpUEJWS3Jua285ODdQM2NBMks4Um9jS1pEUFp4SFF5NkhIcjR0WWszSnhha2EtZWFGeVJSYlRVd0FRSTFYWHF6TzhaOVIwMmpQaUlJQ1BmVXNlM0ZJaHJDQmh3N1JOYTYyeW1aZEl5QWMzbGVmTU5SZmptZ2hEM1ozRERFbGd5REo1RW1EQjFYMFpKV2c1R2RFUndkQVU3cndicUFCX0ZyWW5zeVZpd9IBjAJBVV95cUxPMWdMR2tpQm5sN2ZrNVhuZTI2dFNBVkNzN1JzY2EyRkVjaUJNNHY3WjJDOWxLQ0ZiOWpxNWZ1UTFsclcwaGJsYWwtOEZvUlZhcERtVDRlUjhFT2dvWHBNbWMxVW9rcUt5Q3l1YjlJWXN2QmF6dEVyUFR3UWVJVG9zNW9yTmNMMGJSU1RjMGt1aGsydmtIMmJjbWVCNDVXd3N2WlNCNlBCUjlaVFo3cGxzZEgzZkcxdXhKNllFVXBXVlZkeFc0RWl4ZnNRRTFMWnBuTDcxbnNYRWFOWmV6c3hfaTRlNUgyd0FYd1pzb250VDRyQmdoU19tUDlDTVJ3aTlEd01ETlAyV05HcExY?oc=5"
+   "titulo": "Os 10 melhores livros de 2026, segundo críticos convidados pelo ‘Estadão’ - Estadão",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVkNlcjFDWFV2cXBPT2pYMXNVYkliaW9veWk4OURkS3dtRjNnRmJvdW45SHZFeEVpNG02UWFZcVNhN0NQWkZDaUxZaXZHUDZ2QjRFWl83SkZIUmRYLTU3dk9ndmpIbmtUeDZLYkFTMm5aZHYtZnhXZ2pObmhEQ2RBX1RzLVZCMHk5aTM3bk1WaXEwY05vYjl6MFM2cS16WjkwbkZGbjhwT2dPOGxiaDNHc0lna1nSAboBQVVfeXFMT00tbTMwWVViVUJtMDh3T3YxS2NiTm5WamZmY3VveHZnYUMtcWhqRXRxZWtsaVBHSFJzdGlMX2JyeDd0TWJoY3VvOXRBMzJaMHBzWGpqdFhIVFU2anlEY0JzNGJ2c2JMMWpUQ1FHSzJ1LTFpOVltc1FhenRPdG9IWFFLcFUxRmhZS3pSRVctbDhyRnFwT19SMVV6NW0tXzNEb2I0M1A1VU9HMUp0OWJjamNadHlNOHJidWpn?oc=5"
+  },
+  {
+   "titulo": "Obama mostra seu genuíno pendor para a literatura - O GLOBO",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONjZMN1k3MF8tVGQ3YnhGYUVrRnVlNGttckxyaTN2R3VoeU1PZ183YVRYSHViUVFpbWJBR2RSaF80Z0MxelU3aU9hZW1iMDQ2YUptaWFHRHZOVWtuVWFfbGwtYUx0cDBmVGNvQUJCZ2VxSzRLTlBHWURXMmZVZV8xN3BrZGZ0LWd2R1ZoOHJwLXRQZWd5QWFsT1ZVNFA5Rm1hSk5PWFJWN19aX252NERLWjluWGVELWVUalHSAcgBQVVfeXFMT1RuTTNvQVlmcmVmMjdWaFZhTEQzRjZuUWd2R2JXTGxxN3Q0UlhzUUlGWGU3OE9PanlzWU56TUJERC14X3Y5S1htMTZMUVFqd2NZZ2NNYVBTcnloX25vUHduRFJFR2ppVTNDVlhSNUVENEpNVUxEQ3dhWHZpRm00TkdZN21RN2JNUjJ5eHRqUm4xTDYzN1BJY2ozaVUtSjNrTzFUQTlyZkxfLWlScFhULXkwSVZYMmRGVkV3aXdqbkhRWGlhcTFXZVY?oc=5"
   },
   {
    "titulo": "Nem tudo que se arranca do peito é literatura, diz Nara Vidal - Folha de S.Paulo",
@@ -409,26 +413,22 @@
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbjg2XzNPb1kxQUdfMGttQW1GRWlTc254V3dCdXVOMEg0OWNQZl9XaVhZcmhZako4UDNXaUd1TGhlMDVJR2xBZ0FrSkJqUnBtTDkxQmFYMWxZRTlLamI1Zk93MTNUUUJ4dTczazNNcHpJVlhBcEQ1OUxpTFdWWjdJWXJ4SFpQNTh2eTVRWGN0RldHUk5QUDlwYk5HZWFFRzdNcl9jU194dGtCUlFOd2lwcWpQQ2JVWklkaTA2NU1PYkVnUdIBxwFBVV95cUxNMDlIdXVpWXktM1E3QnR2ZlJBZ1VrTks2VUIwWXZaM2Y2T29ZTTJTVU9kYTRRWWp6cW1YME9zWjUtV3JWNHNIRkJCOWZIQmRlVHV0SlBHRzVDM3ZCQW43aXpnR3lJb053U1k2WGs0dHhLVkFjZDV6WURvY1dpMk9DUVBtUzhPMHdwNW43SERuMUdGYm10azhiQTMxM2pLU2RlSUdNSkN6ZnZlLVNBNDQ5RkhBbHdET3RNZ2FVZzE3MEJVVzZid0Nj?oc=5"
   },
   {
-   "titulo": "Já disponível na Netflix: Nova minissérie baseada em clássico a literatura - AdoroCinema",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4tRXBZSlBURkl6MTlvRUJvUTkwaW5NZGsyTnlJMUtMbXE3RTJRNkpDNVpRc2Y5Zjc1MVFtWlZoLVZBdHJCbUNFVUN0TDVEb3hRdmRWNXV1T055T0trcG0wUkxRZzdyei1ib1JvRTFkY3DSAXZBVV95cUxNMnRXbU92YXF1bXN3ZHNiMjcxekZxcjVneG5QYkdhd1NtaG80bjlWOWJnMmhvd1V5R3ROdEVzQVZfSi1fdEZWWTdOZE9SelkyV2k2ajZfdDI5WElmQ2xFck5zZkxyNjVEMEJoRVVjVVhiSHE2SW53?oc=5"
-  },
-  {
-   "titulo": "5 frases icônicas de Jane Austen, autora de ‘Orgulho e Preconceito’, que seguem atuais - Estadão",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbzEwRDFfRUEzZ3ZyS252aGVtYkVpT2JHaWc3M1NzQTVMV2todk9ESmRNZ0hTTkgyNTR3c1BuYWVUbV9rSml1S3JBeWFmRjdpWlJ0WmVKanpLamFoeTNZcnViX2tkQWJkQTRIWU1BUC0zaHFJQ2xEUUVIc2Q4LVRKMzMyLUlKNVRYTUxtTFY3NmhfYVJULTEtQXNXRmVxdl92SWhxOThzXzJLamltRGdCbGtKZ3duMUVST1kxWnRtaXJQaUJ6cUw3VtIBzgFBVV95cUxObWxRUFJsVzNRakNYSmVoT0JTQkR1dnF2ZFFyUWxtdzIxb2RzUTl3TEJZbmJTOXloZXhYaTZXQjJWNFRmRTRXOXMtbW9wR19MTkp0V2VBTkF1aEhzMGR4UmFXWnJ0WTc2cmZjX0FUb1NtX2h4MU5PUHRwMnVjbHdhUnB4Qmt4bkYxWHV5dWNobzQwYVA2ekYzR2NpdHEzLTR4MVFGaUhkdVFUUVdjU3dNblVLUDY5ZUlsVlYxenM0ZUpFb2VZam1SaTlMNWQ5QQ?oc=5"
+   "titulo": "5 livros para presentear crianças no Natal - Assine Abril",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYVRvQXBib2UyeWVLSGEwVkF5TGhZbjRudnd3R2p2cUV2Zk5ZcjhlNHMwd0MyekpnQVNkUC04RzNYYUlBWFU3YTJycTZlRE42MUlEY0t2alBUNHEtUDA1RXNUcGl5WEtUcUk2QzJUZ21VQzBkaFJ5RzJVLWxqdTBwN2J5QnMwRlF5?oc=5"
   }
  ],
  "poesia": [
   {
-   "titulo": "Cecília Meireles: a poeta que não aceitou ser chamada de poetisa - BBC",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9JVkQ2cVMteEtmTGJ0c3lWR0p5VDNFYm1XRkR4XzFobW01YnA4V3dOZEVoWUtkYVZPazM1TnprWEFTMldvMS1Jc1QzTGU1NVpaZHpsbDJzbjZzQnFidnRBWHJiONIBaEFVX3lxTE9BZERBejFyZzFaUklUYVFUdUNhM3Bid01XR052NkQ1YTg5bGZ6MlZFNVhjQ0U3N1Vyd2c5YXpzVjdqTnNpdW1DLUs5bjcxOElJbTFxNUNISWJMRDFwaHBJZ1BZXzQ3QnAt?oc=5"
+   "titulo": "Separados na infância, irmãos se conhecem por acaso em apresentação de poesia e passam a integrar o mesmo grupo de slam - G1",
+   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPNGVRRU5JRlpUTWt4NGJDOVlrM3hyV0I5b0JuVmdnY1pIOFFoQmxtRmZxd284YkxmVnhUYzlUS2tlbHRhWm9SU05YNEgzSFR1ZHBQZXcyN2V4OUk4bXN0X2JSTWJlaVRmSTRoTG94NHRCQUFWWFVrZDdzT3hsRnlvT0dKY04wT1lmamVWeXZ6RmRvQ1VPNjNjUHR2Y3NfSnJzVm4xWE1mQ1Y1TDA2MXNxdmQ2bUxrNjB5aVZlTjZVaWxrUENzYTNwWUthMVJGMmVWNFAtNVA4T2xYMWlSWGNDREh5Y1BuUWZYakVBNDVabjNicEx3TElra0VJbmx4WDZ1aHB0SERwSWRkbmFQ0gGbAkFVX3lxTE9RMHA1YVpVRmlnblVlMVcyOHFtb1hRUnQxLUt5dFZ6SEFMMm9oZjNoXy1vczhzX3hINmhYenEtYXNkV3A4NUo0YzdyeUpBbzNHUkExbFN0b0JVWXlhRGhmOFU1RDlGaEVHamZXT2I0MUtkMGlkNlRXRWo1alBfWTNpQ3NVRUJzejh0bEJuVGEwT2dSR1dyb2w4dE05ZlpqbFlScXQ4alloYzMzVmVJOFRJdkVPNFRrMDJWMlZkMGN2SlRWaVFfQnlfdlliN0VsaDZNelhWRmpjWHAtckFjWFB5allhbXVWbzlwUUNSSmRWeEl2NW5HZUZ1LTMxcmo3TXhTVmdZbG9pcUxxTXRJVE1hRGtqMXp4ZVpRR2M?oc=5"
   },
   {
    "titulo": "Opinião - Ruy Castro: Poesia não tem hora para ser necessária - Folha de S.Paulo",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNN2xOajVBakF5REhTSnp4WWttd2poSU14ZHNvZjkzVXVjZXVZa2VoNkdaSXBydFV4UUFFZnhXNDZncDI2di11MWEzMXJ6aUtGYW5CS3YyTk9SYnBWcDdrZXNTdjRYSFJJbzJkWWNiNTIzTUtJa3ZVeVlUWE0wRHhjMTBYaDhJS2lYSGFKMkhxN1lVR1BEQjZnWjQxdEhxeWRWRGZJ?oc=5"
   },
   {
-   "titulo": "Os livros do ano: confira os destaques da poesia em 2026, com Raúl Zurita e Anne Carson - O GLOBO",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNdm5RVml3RkMyWE1ZczJOY0t3MzZMWEVMLVFsQXBrOUZlTmJoNDdScmxncFJYeGZoLWgxejRKRkU0VTlqY2xzVUxfVzViN181Y3FHTktkS0c4VGl3YzMxd3RnRmFCeDl6Rk53ejU1eHJvb1A3OWFRaG9IWlVRVDl5d3kxcnU5eVpMRTN4eDVmcTMyZE5RanBNRnEyQUpYRzBaaWJWQWUtRkxJbDJGb2EwY3FFeEpsbDBNa1MtZl9QckhvZmdyZjVtRmw5TTdqbnhXbW1sSWZyY0RSQlpMbmR3RlowWmhFby1Fbldodm9WanBxcjFh0gGDAkFVX3lxTFBieUlqbjgwMnRYc0w4OENKajNUT056V0o0NUZRY3ZiR3F4dHVKaXF1VDMyUkxZbDhkazEza3pkb2tJU2dEb1Qzbk9GOHdNRWhfcWpVTE1sZzJVMFc1UDkxeW1xbk1ra0d5V21sVEtQcWNBd3JfX1AwZnZmb2Vxa3Atc1lXVmswMU8zX1pkNkk5NWNyOVZPSE9Samh2ZTN3WTdtcUpWb0VKZ1g4a2dOZ3AyVDN6clNMUEVrN0tEcHdsZ0FubUR5SWRna0FMWjZFUHBzQXJidHB1NTY1amZKLU1iMkRhWFRmZ2dod0syWmdsTGFmZFBhVDY0WlRha1ExTzdnTDA?oc=5"
+   "titulo": "Cecília Meireles: a poeta que não aceitou ser chamada de poetisa - BBC",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9JVkQ2cVMteEtmTGJ0c3lWR0p5VDNFYm1XRkR4XzFobW01YnA4V3dOZEVoWUtkYVZPazM1TnprWEFTMldvMS1Jc1QzTGU1NVpaZHpsbDJzbjZzQnFidnRBWHJiONIBaEFVX3lxTE9BZERBejFyZzFaUklUYVFUdUNhM3Bid01XR052NkQ1YTg5bGZ6MlZFNVhjQ0U3N1Vyd2c5YXpzVjdqTnNpdW1DLUs5bjcxOElJbTFxNUNISWJMRDFwaHBJZ1BZXzQ3QnAt?oc=5"
   },
   {
    "titulo": "Nomes femininos raros e sofisticados: ideias delicadas que carregam poesia e história - Terra",
@@ -441,24 +441,24 @@
  ],
  "astronautas antigos": [
   {
-   "titulo": "Por que algumas pessoas ainda dizem acreditar que alienígenas moldaram civilizações antigas - Folha de S.Paulo",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQcXpVT1hYd3ZkRnZnUmhFX1pCd0JKZFA0UzZrYk8ta1Nra01iWFNFS1RYVGdZNlRwenh2NHFKaXA0YUdLQzhzNE9pczJmR2RUVHByNWRPaG9BZFVCbUNuZ21oYnVqUGNSbGF3YW1VT1JXUkVLTlVLMnVuMDRud25pOFpVUjJnY0Q3QmVJd0NUMWdEMlhKa3B0clg2Wmhodnp6N2VKbjd4Y2IwTEY4bjc1ZlNhTDB5SjVoRXgyWXBaZ1IxSjhZczA5NGU3b0t2MGtQajdvemZCUzllOEXSAeABQVVfeXFMTnZINzJUZWlURGJtcmRaVWZKY2pwdEdTQU1rNEp3NkRMNDJ1OXd3Ml85azVvNEIyaW8xdW84TTlSM0lBaTYxSmFFb1Y4bXlScXhVRzJ3UjhhT1JwVDhIekoyZXc5NXR3dEExaE1aTUE5VXVRLWVDX3p1Q3lxOURhMnd3NXlqY0lueFl5Q3B2ZW10VjBaYktFZjJTdDNBNE1lSXIyS3NtS3FtdlIwYU5DeVVZSEREVjdwUEdCZnJDdVNEWjJPT0dtMU80YldZSTF5T3BBN19nNld0eEpYcC1QbXQ?oc=5"
-  },
-  {
-   "titulo": "Veja imagens da Lua captadas pela missão Artemis II - Diário do Nordeste",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOXZKRjg1V1ZyZGtLZ1VscUZBQ29zbGpoWWRKUFlUeUVXRlltdkFSUi16YWxSV21jbjBqbDJ1Y183eUhkd1dCXzE4dUdHcnFoa3VyLVZsd3lmeThhRll2MUFidm0tYl9DM1hwaDVDQmRQZ0RZV3ZaRGxEeG5peXprRm54N1JXNVhQbWlWTjlxbFFyZDJrbVV1YjBLUEIyZHBWa2V0VVAyV1VMUHBSVVd5QWdxTGgxdUM1NHMxTW10aFgtbHc?oc=5"
-  },
-  {
-   "titulo": "HP ZBook Fury G9: conheça os novos notebooks recebidos pelos astronautas da ISS - Estadão",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPak8zX2Z5UnJZYmktNGlNODdDNnRrTXM4QkVINGhjalFzQmphRHpGdmZySG5JTzBxR2kxOC04ME4tX1g0aWhtaDNSUHI3R2RpZkh2cjVWRXpDREk1SUVvYlo2c1pENVJvcm1NSE1LTk8xNnFicHRTY0ZqVGRNRGZzOFU4QjVKMDJWVVNudGlnV0lmRXlUNUdsUDQzeDBkSnZmUlFvZ3ZIajhZSGNrejktTWtfdWlpMHROZWVqdGNpbWxKMkVnelhsSXl0RXR6ODhMd1hOQm9R0gHbAUFVX3lxTE8tRldTSGxBQkFia1R4QmdrVU00R2o0Z0g3am50UExzS3BCTHpTSF81ZUxrd1dlQzVKV0QtSktjSE1NUFE3T0NKdVpPN19KT05Ed25Sd0RDWi1naWVtUThKa2ZJMVFqY0J4VjVTVzZWeTB5eXE0VVczRnJKcjJnUFEtb2YwRFZoRWxzX29UU1ZfQmZqLXNwYTliUGdzMURCTXJJY0JuV3dzYmVHSGVwcGxUWDhYMnZZaDlPTDI3NlRreWdBamhlSWlZaTcxcDRzQVVIeEVPaFU4NjFUbw?oc=5"
-  },
-  {
    "titulo": "Em 1966, a NASA lançou foguetes da areia do balneário mais antigo do Brasil para estudar um eclipse total do Sol - Brasil 247",
    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPcVdrNHRWOE5fc2NSejBZdEw1cGwtV1JxVzlpbzMxQ3laSVRfTUF0OXlpOTU0QmUzcWVSNHBNYTVycUpybEVTUGYtWnVvNkFQc3AxZ19Dem9yXzlZWVdTeVVub2dfOVFVX0pla1FVamhaODFVZm9ybFg0RXBTZEhTeERZQjV4b3RHaHVlTS14a1cweFdwWTNielhRb1VBMGdjQThueEdkSWFYc2hJTU04Z21SSWNLSEE3YTRUUUc2UU10MXd6eWpKelBqR1dWOEVCTDhFRXFRQ29yX0JjQUU2em9pMXk1NmV1SWFWV0R5VV9FQQ?oc=5"
   },
   {
+   "titulo": "Missão de resgate do antigo telescópio espacial da Nasa fracassa - Terra",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQOVduMC1NZUN3c1QxSWo4NXFlVWp6X3VrM0pYQ2g3TW9uU1BiNHR0ZkpDTDNFNzFFWlkwOG9tbkYyUjIza1FvQzNnWnU2TG9DWmgzVEo0RVRkS2xKZXFuZWxtOHdZdC1sNzJEOERKNHhfQUNNXzlMLVh0LUs3YTh1T19ZN2kyZmZ2VmtubWdZTXBNb0FrWHNDMDliTE03MDR2ZlFvQjdqWUMyOG9pcjV3U0tqT0VzcFl5QzdyeldlR0ZaWWRDa1J3MkstbkI4T05MYTFnX0lKampENVlRNEs3YUdEclQ?oc=5"
+  },
+  {
+   "titulo": "Por que algumas pessoas ainda dizem acreditar que alienígenas moldaram civilizações antigas - Folha de S.Paulo",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQcXpVT1hYd3ZkRnZnUmhFX1pCd0JKZFA0UzZrYk8ta1Nra01iWFNFS1RYVGdZNlRwenh2NHFKaXA0YUdLQzhzNE9pczJmR2RUVHByNWRPaG9BZFVCbUNuZ21oYnVqUGNSbGF3YW1VT1JXUkVLTlVLMnVuMDRud25pOFpVUjJnY0Q3QmVJd0NUMWdEMlhKa3B0clg2Wmhodnp6N2VKbjd4Y2IwTEY4bjc1ZlNhTDB5SjVoRXgyWXBaZ1IxSjhZczA5NGU3b0t2MGtQajdvemZCUzllOEXSAeABQVVfeXFMTnZINzJUZWlURGJtcmRaVWZKY2pwdEdTQU1rNEp3NkRMNDJ1OXd3Ml85azVvNEIyaW8xdW84TTlSM0lBaTYxSmFFb1Y4bXlScXhVRzJ3UjhhT1JwVDhIekoyZXc5NXR3dEExaE1aTUE5VXVRLWVDX3p1Q3lxOURhMnd3NXlqY0lueFl5Q3B2ZW10VjBaYktFZjJTdDNBNE1lSXIyS3NtS3FtdlIwYU5DeVVZSEREVjdwUEdCZnJDdVNEWjJPT0dtMU80YldZSTF5T3BBN19nNld0eEpYcC1QbXQ?oc=5"
+  },
+  {
    "titulo": "Não, os deuses não eram astronautas - Globo",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOE5MdjYwaGZ5M3l3MnNYRkN0ZDNYd1JRN1I4MW1VX3I4a2c1bTAzSlZic1RzYUhFTXpzVF9Fckp4bldqWGJhOVNkZjhTZ0hmXzlGSklsdkRXYWNIaXByelJFbEUxZTZYUHhHUzEtR2dfUnA3QVYya1B4ajQtSVhSM2hOVklXVGxhOGdndVlMRmtXaUZuNjlNZlgxcDdCU0pPTXFjXzBHUjN4T0XSAbABQVVfeXFMTzU4REV0bkQ4LTEtMFAtREVYa3E2bGpHY1NYeDJodmthWWdVM1VYb3psSzVSN1VzZmxjTUluQ3dWVnBITEk5dFpFUHNJZ3pVbXJ1MVFOcGZCTnZCVkdycTlCbldUVEMwTmtPWmxUV21TRnVCcWZ4dXUwZ01RcldDMUpjcFAtc3pKTXBCWWxIRG1xV3ZZWUVtZU8xMXIycFFMdktSRHMyYlBTTktRQ1dqTGw?oc=5"
+  },
+  {
+   "titulo": "Veja imagens da Lua captadas pela missão Artemis II - Diário do Nordeste",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOXZKRjg1V1ZyZGtLZ1VscUZBQ29zbGpoWWRKUFlUeUVXRlltdkFSUi16YWxSV21jbjBqbDJ1Y183eUhkd1dCXzE4dUdHcnFoa3VyLVZsd3lmeThhRll2MUFidm0tYl9DM1hwaDVDQmRQZ0RZV3ZaRGxEeG5peXprRm54N1JXNVhQbWlWTjlxbFFyZDJrbVV1YjBLUEIyZHBWa2V0VVAyV1VMUHBSVVd5QWdxTGgxdUM1NHMxTW10aFgtbHc?oc=5"
   }
  ],
  "música minimalista": [
@@ -475,8 +475,8 @@
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQ1JoczFkS2p5T2JhMDk4ZVlhNlFxT29Rb0M0Ymotbl9LckRIOGhsTzNXS04zSHlOSlZwNG10X01rcFlqRVdzTDNWb1d1V2l4TE5WMTNmLTFXUmhLQWtqM3QyTGl5elRCMWFGZ2xpdUlkb051cWlONXVJVm9ocUJ4MU5fVExNZw?oc=5"
   },
   {
-   "titulo": "Caio Fonseca, músico do DF, anuncia lançamento de Espectro Concreto, seu primeiro álbum solo e autoral - Visite Brasília",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQeGRLTlh4MkFGamt3XzdKQTBRLWxiX19vUFFtNWtxQVZUeDQwYktZbFF1SnZ4Ukg3UkJuVFVRakk5Q2RnekFWUEZfLVJqazh6LXh0Ukdic1JJRTF4clZKYzMtRGI1bGlGWGlNSUdPeEQtNHhkODlZc2taVG1ZQVAzWmJnZFd6Sm5sVzZEQ2V0UFZnNTBXZ2JhM240REtVN180a1lNV1doN01Gakh1WXR6NUtTTlh6WFdtU0hMcHp6bFRoRnI1UzZadWFwaUdMY0xzZFJYUg?oc=5"
+   "titulo": "Músico brasiliense Caio Fonseca lança single “Céu Descoberto” - Jornal de Brasília",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdEMtUWZkUXNucmdDSk11TlZIMk9ya1FNZWZBMmZRbFBkcWNCWWFpQ0FVVUVEYmxwY0poWFZhV3dsaDBGbW5DNVBqeXlyX0JFWC14bTFOazNGNzNVZXA3cHFHSF9wQzNpMHN2ajNYcjBqX3h5dG1peHZPaVFDdkh0bkoyclBBMjNlUS1MTk9VWENOQVJWUXAtTDBnaXdhVzJ3VE1xMTRMZw?oc=5"
   },
   {
    "titulo": "Minimalista, Letrux lança novo disco cravando seu lugar no pop alternativo - NOIZE",
@@ -507,16 +507,12 @@
  ],
  "Viamão": [
   {
-   "titulo": "Previsão do tempo hoje para Viamão (RS): Tempo nublado com chuva forte durante o dia; à noite, chuva diminui de intensidade, mas não para - G1",
-   "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxQWlZkLXB3WmZRaGh5MDcyVkg2QklQN05jQzBJczNYMGpISVJqSVdTbjRlNUpBMTBtdERYMVNvVFF2bi1oNE04UG5BQnE3Zmd1Yjl1dmFjM1BVSDlnaGVKcFQxQ0FSUHRtSm1TLXFnUHBHRTVaY255VGc3aFI5SkhUbEhfV1dfbjZQNDNNb3pvYTljc2RwRWNkMWJCZ2xmNmxZRlpoOHJVRDd5UVdEVjdvSjBuM3JQZXNBbjc1a29YbS1OLUt1STVhbDVHLWlncDdoNWJ5bWxyNFUwblVpVWJvR3dqQVdROWlBV01JdTd3V1JfbldtTmhsLWtnVHRIRmFUUzZScU03NkZzNlI1cWdTaW51amdTb0Yyamt4SUEtXzVrejlUY3U1eFpOU2FiOVFxRk9SLVAwOXZyNEM40gHLAkFVX3lxTFBtN0lXSFlyUHVfWm9IZUEyc2NvRnhLUWlfY2Rhd2pnN3p4WnIxR2R6eXVhcFd6blFQTldLOHhHUHp2NjdXN1ZxNEJ1V1VNd2NEanZjRkxJb1NGOUZuRU5HMUNlR1NzZlVqLTRtNU93SEhoZUxscnUyb2NVTTFabDl1RFlIS1NzQXg4OXczT0lvNjJHeGhfS0dGWG1DTFUtd0lfblpKaWZ5ZE1OdDE3bWtvY3pKMTVZdzlqdUEwVU1Ib0p6bzF3ZlkydlRrMXFaS2k5LUtSV3JpWFJkWmNaemFEWGltMC1wcmd5YWxjUFY5VWFRLUhsM3FJdHpybTd2MzdLV1RYdWZQaUNqMC0xTVFPRVNRdVFJREdCcV9jQ3g4cW9PYmpSelNmQjBWeGNwVTFVUjRFS3hzbGMzSWtFcy1SZmlfREZuR25BWnM?oc=5"
+   "titulo": "Previsão do tempo hoje para Viamão (RS): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva - G1",
+   "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPRDZKTEplN0U3ZVdnSzVhaS1yWl9rSkY1QjRDUHRkYUhLOG1kaXU4LWxkUkNVaVVVM21IeF9uN3FGQ1VUbFhsMFB3YTNhLUxWbnM3TW8ySGRqNEhBd2sxTHVBX3ZmRklTbW9la3p5akI4SzFiNUw1UG5TUUJGREM1M3RiS05MYUNBbnkzUXB3d3NaOGNsNE5aTE1iaGU2NnN4MjZyNVpDRllmQUVIQml6T0Q0TThlUkJiVHExRGVtUTNaSkU4MDZkdG91azVILXRhNG5acFhEal8yNDJFd1NpTlF6OUw3RHRpS3NjaFJ0OURoMWlPbVNGQU5ka09ZbEltN21NRUVkZGEzZkliZ2pFclJreVNTSFR5cUFmYjZTWjVLSEt40gGzAkFVX3lxTE9oZE1ZbmZLUjBkUTdLUUhkd3E5VEJnMHBEZG11NkdzaVdyNTVRMzhCWndxQVR3LXFJVW1Udzl5MEVRS3dEMHNEdUhMS3AzZEtUUnQwWFdGOHZ1VVcwVTNfUTlMZGRXYlAySHFra0V6VzJ4U09zMmp4YWZRanhyeFFReHAwLUEtemRFUEpyRWVMSm1lQ1d5QjRINUcxakZYMEdTbXdEUkVYSHdnZ2liY2ZxMzNHdFpCcWFNenFydjZZa3lhUkFSb19NYTNpcng3cmk2S3hIUDZqMXVGQU9qWmZyVDNNTGwyTnRHa0JHYzRfaEZOZzFmVVRhMU9sQmRrdUctMVZ4YURCSTdGYVUtb1N0RU4xZHBYOGlfcXVUSEhGVE9EZ2dZZ0hiNGFTVEg3am4xcnM?oc=5"
   },
   {
-   "titulo": "Operação Jogo Duplo: Polícia Civil apreende arsenal com 13 armas e prende 2 em Porto Alegre e Viamão - Terra",
-   "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNQVJBb285WG1oTC03YWZWcDcyUHFNSjZnakpqOXBobXdpN25BRUZ3amJ2cld5em5WY2Vra0VDOXNweXdLOTN0SUFpdUJvbUpZV2tLcjZKUFpzSE5xUzVsWE1CWlBib1NBaG5nVld3Xy1mTlI4aU5DVmpkM1JYZlNOQXgyOEh5RHBJNHNtVFZFWG5fak43RDE1YVdHYUxuVk83dVpFWGgzUVVLamNNVENKa0Rqd1c5WnBfdUFEWlJNZ3BKUTFnOVM3b1lLM2lFSmZXdnJuS3REelpudjg5bTdMLUZna1BKVmFYX096RUw2LUdFN3lPVlhsVENnMkNQZERjOEY4UlBjWTUzcWlvUVpLRTgya1RHSXJoY2ZkWVd1WQ?oc=5"
-  },
-  {
-   "titulo": "Gasolina sobe em Viamão (RS) nesta semana; veja preço do litro - UOL Economia",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcTZ4NmhvVWtPNndtTlhrekRWTEwyb2hKUU9uVThIQVQ3N1kyRXFlR1B2VllPOVQ1UXA5QXVteW9Xc0draGZxQU14U2NmTy1lYmpqQ04wcnR6eDV6WG44dldkWHg5Vnp5Qzk2cnNpUzgyMV9oaHlWVVUyUDZZZF9KLWh6cmFhTk1wNVZXRV9RSVNLMzNCX3pNUVk3djRfQjRZczY4UTRRZzVXa0J1SWZpMUJjNHA2Z09ZRGlfQg?oc=5"
+   "titulo": "Audiência Pública em Viamão trata da qualidade da água do Guaíba - PT Assembleia RS",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYVowVU0wSllwcEwxdTJ4bEN2VDVMTU84dWxPNUdsb2RlazhHTmhSRnJ5ZW95TkYtMjZ0R3lUbWh6SlJYczB4VzNCY0lYNFJydXVZQ1NsSGZrVEV6cDhodXdUa3dKaDFna1VvSW5kLUhTYlEzeEEyVTBNeE9fcVBsN0FDMVJyajc3NU9Ob2MwWTlGVnNDWkFBOWFKYkFyRlAyZi1qOWg0dEZodw?oc=5"
   },
   {
    "titulo": "IFRS Campus Viamão terá horário especial durante o recesso escolar - IFRS",
@@ -525,6 +521,10 @@
   {
    "titulo": "Procon de Viamão terá atendimento presencial da Corsan na terça-feira - CORSAN",
    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPbDZBeEFkMm1EMUI4bDQ1X1ZBbFN0ZDZzd3E2cTh3cVF4YTA2QW02NmZlSXRrUUs5THI5VmxHRmlsZ19qcTBnZ01ma3BRbVl2b19kSWxUSDNVN0E0Y053WnlIN0NlRTZLVEJ2LWZkMWVqMkpNVXJpNkhYWnVYR0dHVnFwV3NYdF9OVXNhUlVNRThTcmVYbDByZnlhZXhhSkRSZEZqUkFZSURoY1hMMmszQ2owWTFsbk14ODlvajh1SzhjdU9hMGd0ZDFzQ2ZVeG8?oc=5"
+  },
+  {
+   "titulo": "Ato celebra plantio de lavouras de arroz agroecológico em assentamento em Viamão (RS) - www.gov.br",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOQzNwWFpucllhajNQVkJJdUJxVlNNU3ZMSWt4QlMyWEZpVTVXRzB4ZUxtb3hwRUw1VU5GUVd6ZXFaaURoOTFsc3ZxSmQ3VEppVFJsMnlqN2EweHJJQzlBeTRPdXF1TTNQR2VRY2JWM21KTUFEV05LZFQ3cHJpbFZ0ZFU1a3dyc0p5TlJIdm1YUWZ1OXBGRmgyY0tFQmhTdXhHSlh6QU1zWXRILXFoR0JjYW5PcmdBbzNJZVVrSGZjTkotOWxuV2s0TTRJRm0?oc=5"
   }
  ]
 }
