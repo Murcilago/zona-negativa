@@ -1,16 +1,104 @@
-<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"><meta http-equiv="Pragma" content="no-cache"><meta name="viewport" content="width=device-width,initial-scale=1"><title>notícias — zona negativa.</title><link rel="stylesheet" href="style.css?v=1797737411"><link rel="alternate" type="application/rss+xml" title="zona negativa." href="feed.xml"></head><body>
-<header><div class="logo"><a href="index.html">zona negativa.</a></div></header>
-<div class="layout"><aside><nav><a href="index.html">início</a><a href="sobre.html">sobre</a><a href="noticias.html">notícias</a><a href="escritos.html">escritos</a><a href="critica.html">crítica</a><a href="musica.html">música</a><a href="ufologia.html">ufologia</a><a href="contato.html">contato</a></nav></aside><main><article><h1>notícias.</h1></article><div id="feed"><p>carregando feed…</p></div>
-<script>
-const capas=["4b1828_0591512d73c94a8c9ce75b2954aff39dmv2.jpg", "4b1828_0f5096de48be43a89d819ba962a8040fmv2.jpg", "4b1828_47a185a9c7b545108cda23aa636ef106mv2.jpg", "4b1828_5d60d2588ecc49deba1bfcbc8043df0dmv2.jpg", "4b1828_6583efdda9e04e7691adb53198f9dcd2mv2.jpg", "4b1828_6d1d53a7519f4a7094416f0384567ea1mv2.jpg", "4b1828_930c49cdc847480991beb51b8977df0cmv2.png"];
-const esc=s=>s.replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-fetch("feed.json").then(r=>r.json()).then(d=>{
- let n=0;
- document.getElementById("feed").innerHTML=Object.entries(d).map(([q,items])=>`<h2>> ${esc(q)}</h2><div class="news-grid">`+items.map(i=>{
-  const partes=i.titulo.split(" - "); const fonte=partes.length>1?partes.pop():""; const manchete=partes.join(" - ");
-  const palavras=esc(manchete).split(" "); if(palavras.length>3) palavras[2]=`<span class="chave">${palavras[2]}</span>`;
-  const capa=capas[n++%capas.length];
-  return `<a class="news-card" href="${esc(i.link)}" target="_blank" rel="noopener"><img src="assets/${capa}" alt=""><span class="veu"></span><span class="marca">zona negativa. &gt; ${esc(q)}</span><h3>${palavras.join(" ")}</h3><span class="rodape"><span>${esc(fonte)}</span><span>zona negativa.</span></span></a>`;
- }).join("")+"</div>").join("");
-}).catch(()=>document.getElementById("feed").innerHTML="<p>feed indisponível agora</p>");
-</script><article><h2>leva a zona contigo.</h2><p>Amigo, quer nosso feed no teu site ou leitor? Pega os links:</p><p><a href="feed.xml">&gt; posts da zona — RSS</a> · <a href="feed.json">&gt; notícias da zona — JSON</a> · <a href="posts.json">&gt; posts e categorias — JSON</a></p></article></main></div><footer>zona negativa. — <a href="controle.html">lumaora</a> ana ana seluana</footer></body></html>
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      http-equiv="Cache-Control"
+      content="no-cache, no-store, must-revalidate"
+    />
+    <meta http-equiv="Pragma" content="no-cache" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>notícias — zona negativa.</title>
+    <link rel="stylesheet" href="style.css?v=1797737411" />
+    <link
+      rel="alternate"
+      type="application/rss+xml"
+      title="zona negativa."
+      href="feed.xml"
+    />
+  </head>
+  <body>
+    <header>
+      <div class="logo"><a href="index.html">zona negativa.</a></div>
+    </header>
+    <div class="layout">
+      <aside>
+        <nav>
+          <a href="index.html">início</a><a href="sobre.html">sobre</a
+          ><a href="noticias.html">notícias</a
+          ><a href="escritos.html">escritos</a><a href="critica.html">crítica</a
+          ><a href="musica.html">música</a><a href="ufologia.html">ufologia</a
+          ><a href="contato.html">contato</a>
+        </nav>
+      </aside>
+      <main>
+        <article><h1>notícias.</h1></article>
+        <div id="feed"><p>carregando feed…</p></div>
+        <script>
+          const capas = [
+            "4b1828_0591512d73c94a8c9ce75b2954aff39dmv2.jpg",
+            "4b1828_0f5096de48be43a89d819ba962a8040fmv2.jpg",
+            "4b1828_47a185a9c7b545108cda23aa636ef106mv2.jpg",
+            "4b1828_5d60d2588ecc49deba1bfcbc8043df0dmv2.jpg",
+            "4b1828_6583efdda9e04e7691adb53198f9dcd2mv2.jpg",
+            "4b1828_6d1d53a7519f4a7094416f0384567ea1mv2.jpg",
+            "4b1828_930c49cdc847480991beb51b8977df0cmv2.png",
+          ];
+          const esc = (s) =>
+            s.replace(
+              /[&<>"']/g,
+              (c) =>
+                ({
+                  "&": "&amp;",
+                  "<": "&lt;",
+                  ">": "&gt;",
+                  '"': "&quot;",
+                  "'": "&#39;",
+                })[c],
+            );
+          fetch("feed.json")
+            .then((r) => r.json())
+            .then((d) => {
+              let n = 0;
+              document.getElementById("feed").innerHTML = Object.entries(d)
+                .map(
+                  ([q, items]) =>
+                    `<h2>> ${esc(q)}</h2><div class="news-grid">` +
+                    items
+                      .map((i) => {
+                        const partes = i.titulo.split(" - ");
+                        const fonte = partes.length > 1 ? partes.pop() : "";
+                        const manchete = partes.join(" - ");
+                        const palavras = esc(manchete).split(" ");
+                        if (palavras.length > 3)
+                          palavras[2] = `<span class="chave">${palavras[2]}</span>`;
+                        const capa = capas[n++ % capas.length];
+                        return `<a class="news-card" href="${esc(i.link)}" target="_blank" rel="noopener"><img src="assets/${capa}" alt=""><span class="veu"></span><span class="marca">zona negativa. &gt; ${esc(q)}</span><h3>${palavras.join(" ")}</h3><span class="rodape"><span>${esc(fonte)}</span><span>zona negativa.</span></span></a>`;
+                      })
+                      .join("") +
+                    "</div>",
+                )
+                .join("");
+            })
+            .catch(
+              () =>
+                (document.getElementById("feed").innerHTML =
+                  "<p>feed indisponível agora</p>"),
+            );
+        </script>
+        <article>
+          <h2>leva a zona contigo.</h2>
+          <p>Amigo, quer nosso feed no teu site ou leitor? Pega os links:</p>
+          <p>
+            <a href="feed.xml">&gt; posts da zona — RSS</a> ·
+            <a href="feed.json">&gt; notícias da zona — JSON</a> ·
+            <a href="posts.json">&gt; posts e categorias — JSON</a>
+          </p>
+        </article>
+      </main>
+    </div>
+    <footer>
+      zona negativa. — <a href="controle.html">lumaora</a> ana ana seluana
+    </footer>
+  </body>
+</html>
