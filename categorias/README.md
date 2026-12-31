@@ -7,7 +7,7 @@ Guia para nos orientar: cada categoria, sua página e seus posts.
 | literatura | escritos.html | O Extraordinário; Palavras como setas; O Impulso |
 | cinema | critica.html | The Rig; O Silo |
 | notícias e opiniões | escritos.html | — |
-| música | musica.html | Tristania e o gótico que jamais existiu |
+| música | musica.html | Introspection — Myriads; Tristania e o gótico que jamais existiu |
 | ficção, crônicas e devaneios | escritos.html | O Extraordinário; Palavras como setas; O Impulso |
 | ufologia | ufologia.html | O Extraordinário; Ufologia numa hora dessas |
 | sci-fi | sci-fi.html | Ufologia numa hora dessas |
